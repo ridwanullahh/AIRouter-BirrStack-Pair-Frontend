@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /api/
+Disallow: /app/
+Disallow: /auth/
+Allow: /
+Sitemap: https://appserver-10134675676.development.catalystappsail.com/airouter/sitemap-index.xml
+Sitemap: https://appserver-10134675676.development.catalystappsail.com/airouter/sitemap.xml

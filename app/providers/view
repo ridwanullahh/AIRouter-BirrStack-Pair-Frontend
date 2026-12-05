@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-7xoob3d3><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="theme-color" content="#05B34D"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"><meta name="generator" content="Astro v7.4.7"><title>Provider</title><meta name="description" content="AIRouter — enterprise multi-provider AI routing console. Combos, providers, keys, and realtime usage."><script>
+(function () {
+  try {
+    var stored = localStorage.getItem('airouter-theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = stored || (prefersDark ? 'dark' : 'light');
+    var root = document.documentElement;
+    root.classList.remove('light', 'dark');
+    root.classList.add(theme);
+    root.dataset.theme = theme;
+    root.style.colorScheme = theme;
+  } catch (e) {
+    document.documentElement.classList.add('light');
+  }
+})();
+</script><script>window.__AIR_RUNTIME__ = {"LB_BASE":"https://birrstack-server-fleet.onrender.com/airouter","LB_PROJECT":"airouter-beta"};</script><script type="module" src="/_astro/AppLayout.astro_astro_type_script_index_0_lang.Dx-5YGC_.js"></script><link rel="stylesheet" href="/_astro/Toast.n4wNSFYC.css"><link rel="stylesheet" href="/_astro/view.4X8ihcrx.css"><link rel="stylesheet" href="/_astro/AppLayout.-KOMrawY.css"></head><body data-astro-cid-7xoob3d3><div id="toast-root" class="toast-root" role="region" aria-live="polite" aria-label="Notifications" data-astro-cid-tqaiyvz2></div><script type="module">window.showToast=e=>{let t=document.getElementById(`toast-root`);if(!t)return;let n=document.createElement(`div`);n.className=`toast toast-${e.type??`info`}`,n.textContent=e.message,t.appendChild(n);let r=e.duration??3500;setTimeout(()=>{n.style.transition=`opacity 0.3s, transform 0.3s`,n.style.opacity=`0`,n.style.transform=`translateY(-120%)`,setTimeout(()=>n.remove(),320)},r)};</script><header class="topbar" data-app-header data-astro-cid-isef26zo><div class="topbar-inner" data-astro-cid-isef26zo><div class="topbar-left" data-astro-cid-isef26zo><button type="button" class="hamburger" data-sidebar-toggle aria-label="Open menu" aria-controls="app-sidebar" aria-expanded="false" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a href="/" class="topbar-glyph" aria-label="AIRouter home" data-astro-cid-isef26zo><svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-isef26zo><rect width="32" height="32" rx="9" fill="var(--primary)" data-astro-cid-isef26zo></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-isef26zo></path><circle cx="16" cy="9" r="1.8" fill="var(--accent)" data-astro-cid-isef26zo></circle></svg></a><nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-isef26zo><span class="crumb-root mono" data-astro-cid-isef26zo>AIROUTER</span><span class="crumb-sep" data-astro-cid-isef26zo>/</span><span class="crumb-page" data-astro-cid-isef26zo>Provider</span></nav></div><div class="topbar-actions" data-astro-cid-isef26zo><span class="live-chip" title="Realtime API — no baking, no snapshots" data-astro-cid-isef26zo><span class="led led-live" data-astro-cid-isef26zo></span><span class="live-chip-text" data-astro-cid-isef26zo>LIVE API</span></span><style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();</script><script>(function(){function e(t){"@babel/helpers - typeof";return e=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},e(t)}function t(t,n){if(e(t)!=`object`||!t)return t;var r=t[Symbol.toPrimitive];if(r!==void 0){var i=r.call(t,n||`default`);if(e(i)!=`object`)return i;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(n===`string`?String:Number)(t)}function n(n){var r=t(n,`string`);return e(r)==`symbol`?r:r+``}function r(e,t,r){return(t=n(t))in e?Object.defineProperty(e,t,{value:r,enumerable:!0,configurable:!0,writable:!0}):e[t]=r,e}let i=/* @__PURE__ */ new Set([`__proto__`,`constructor`,`prototype`]);{let e={0:e=>a(e),1:e=>n(e),2:e=>new RegExp(e),3:e=>new Date(e),4:e=>new Map(n(e)),5:e=>new Set(n(e)),6:e=>BigInt(e),7:e=>new URL(e),8:e=>new Uint8Array(e),9:e=>new Uint16Array(e),10:e=>new Uint32Array(e),11:e=>1/0*e},t=t=>{let[n,r]=t;return n in e?e[n](r):void 0},n=e=>e.map(t),a=e=>typeof e!=`object`||!e?e:Object.fromEntries(Object.entries(e).map(([e,n])=>[e,t(n)]));class o extends HTMLElement{constructor(...e){super(...e),r(this,`Component`,void 0),r(this,`hydrator`,void 0),r(this,`hydrate`,async()=>{var e;if(!this.hydrator||!this.isConnected)return;let t=(e=this.parentElement)==null?void 0:e.closest(`astro-island[ssr]`);if(t){t.addEventListener(`astro:hydrate`,this.hydrate,{once:!0});return}let n=this.querySelectorAll(`astro-slot`),r={},i=this.querySelectorAll(`template[data-astro-template]`);for(let e of i){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`data-astro-template`)||`default`]=e.innerHTML,e.remove())}for(let e of n){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`name`)||`default`]=e.innerHTML)}let o;try{o=this.hasAttribute(`props`)?a(JSON.parse(this.getAttribute(`props`))):{}}catch(e){let t=this.getAttribute(`component-url`)||`<unknown>`,n=this.getAttribute(`component-export`);throw n&&(t+=` (export ${n})`),console.error(`[hydrate] Error parsing props for component ${t}`,this.getAttribute(`props`),e),e}await this.hydrator(this)(this.Component,o,r,{client:this.getAttribute(`client`)}),this.removeAttribute(`ssr`),this.dispatchEvent(new CustomEvent(`astro:hydrate`))}),r(this,`unmount`,()=>{this.isConnected||this.dispatchEvent(new CustomEvent(`astro:unmount`))})}disconnectedCallback(){document.removeEventListener(`astro:after-swap`,this.unmount),document.addEventListener(`astro:after-swap`,this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute(`await-children`)||document.readyState===`interactive`||document.readyState===`complete`)this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener(`DOMContentLoaded`,e),t.disconnect(),this.childrenConnectedCallback()},t=new MutationObserver(()=>{var t;((t=this.lastChild)==null?void 0:t.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue===`astro:end`&&(this.lastChild.remove(),e())});t.observe(this,{childList:!0}),document.addEventListener(`DOMContentLoaded`,e)}}async childrenConnectedCallback(){let e=this.getAttribute(`before-hydration-url`);e&&await import(e),this.start()}getRetryImportUrl(e){let t=new URL(e,document.baseURI);return t.searchParams.set(`astro-retry`,Date.now().toString()),t.toString()}async importWithRetry(e){try{return await import(e)}catch(t){return await new Promise(e=>setTimeout(e,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let t=this.getAttribute(`component-url`),n=new CustomEvent(`astro:hydration-error`,{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:t}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${t}`,e)}async start(){let e=JSON.parse(this.getAttribute(`opts`)),t=this.getAttribute(`client`);if(Astro[t]===void 0)window.addEventListener(`astro:${t}`,()=>this.start(),{once:!0});else try{await Astro[t](async()=>{let e=this.getAttribute(`renderer-url`);try{let[t,{default:n}]=await Promise.all([this.importWithRetry(this.getAttribute(`component-url`)),e?this.importWithRetry(e):Promise.resolve({default:()=>()=>{}})]),r=this.getAttribute(`component-export`)||`default`;if(r.includes(`.`)){this.Component=t;for(let e of r.split(`.`)){if(i.has(e)||!this.Component||typeof this.Component!=`object`&&typeof this.Component!=`function`||!Object.hasOwn(this.Component,e))throw Error(`Invalid component export path: ${r}`);this.Component=this.Component[e]}}else{if(i.has(r))throw Error(`Invalid component export path: ${r}`);this.Component=t[r]}return this.hydrator=n,this.hydrate}catch(e){return this.handleHydrationError(e),()=>{}}},e,this)}catch(e){this.handleHydrationError(e)}}attributeChangedCallback(){this.hydrate()}}r(o,`observedAttributes`,[`props`]),customElements.get(`astro-island`)||customElements.define(`astro-island`,o)}})();</script><astro-island uid="Z1cPzsp" prefix="s0" component-url="/_astro/ThemeToggle.BLLSU2C6.js" component-export="default" renderer-url="/_astro/client.CxjRgurL.js" props="{&quot;data-astro-cid-isef26zo&quot;:[0,true]}" ssr client="load" opts="{&quot;name&quot;:&quot;ThemeToggle&quot;,&quot;value&quot;:true}" await-children><button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Dark mode" data-astro-cid-isef26zo="true" data-v-e5350ff8><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-v-e5350ff8><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z" data-v-e5350ff8></path></svg></button><!--astro:end--></astro-island><div class="avatar-menu" data-astro-cid-isef26zo><button type="button" class="avatar-btn" data-avatar-toggle aria-label="Account menu" data-astro-cid-isef26zo><span class="avatar-circle" data-astro-cid-isef26zo>A</span></button><div class="avatar-dropdown" data-avatar-dropdown hidden data-astro-cid-isef26zo><a href="/app/profile" class="avatar-item" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span data-astro-cid-isef26zo>Profile</span></a><a href="/app/settings" class="avatar-item" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span data-astro-cid-isef26zo>Settings</span></a><a href="/auth/logout" class="avatar-item" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg><span data-astro-cid-isef26zo>Sign out</span></a></div></div></div></div></header><script type="module">document.addEventListener(`click`,e=>{let t=e.target,n=t.closest(`[data-avatar-toggle]`),r=document.querySelector(`[data-avatar-dropdown]`);r&&(n?(e.stopPropagation(),r.hasAttribute(`hidden`)?r.removeAttribute(`hidden`):r.setAttribute(`hidden`,``)):r.contains(t)||r.setAttribute(`hidden`,``))}),document.addEventListener(`click`,e=>{let t=e.target.closest(`[data-sidebar-toggle]`);if(!t)return;e.preventDefault();let n=window.airouterSidebar;if(n&&typeof n.toggle==`function`){n.toggle();let e=n.isOpen?n.isOpen():!1;t.setAttribute(`aria-expanded`,e?`true`:`false`)}});</script><div class="app-body app-body-shell" data-astro-cid-7xoob3d3><aside class="rail" id="app-sidebar" aria-label="Primary" data-sidebar data-astro-cid-cadiappb><div class="rail-brand" data-astro-cid-cadiappb><a href="/app/dashboard" class="rail-brand-link" aria-label="AIRouter console" data-astro-cid-cadiappb><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-cadiappb><rect width="32" height="32" rx="9" fill="var(--color-brand-primary)" data-astro-cid-cadiappb></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-cadiappb></path><circle cx="16" cy="9" r="1.8" fill="var(--color-brand-accent)" data-astro-cid-cadiappb></circle></svg><span class="rail-brand-text" data-astro-cid-cadiappb><span class="rail-brand-name" data-astro-cid-cadiappb>AIRouter</span><span class="rail-brand-tag" data-astro-cid-cadiappb>Routing Console</span></span></a><button type="button" class="rail-close" data-sidebar-close aria-label="Close menu" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav class="rail-nav" data-astro-cid-cadiappb><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Overview</p><a href="/app/dashboard" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 12L12 3l9 9"/><path d="M5 10v10h14V10"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Dashboard</span></a><a href="/app/playground" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 11l2 2 4-4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Playground</span></a><a href="/app/usage" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Usage</span></a></div><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Routing</p><a href="/app/combos" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Combos</span><span class="rail-count" data-rail-count="combos" hidden data-astro-cid-cadiappb>0</span></a><a href="/app/providers" class="rail-item active" aria-current="page" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Providers</span><span class="rail-count" data-rail-count="providers" hidden data-astro-cid-cadiappb>0</span></a><a href="/app/routes" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M6 16V8a4 4 0 014-4h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Routes</span></a><a href="/app/ai-config" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>AI Config</span></a></div><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Access</p><a href="/app/api-keys" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="7" cy="15" r="3"/><path d="M10 12l9-9"/><path d="M16 6l3 3"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>API Keys</span><span class="rail-count" data-rail-count="keys" hidden data-astro-cid-cadiappb>0</span></a><a href="/app/webhooks" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Webhooks</span></a></div><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Account</p><a href="/app/team" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Team</span></a><a href="/app/billing" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 14l4-4"/><path d="M3 18a9 9 0 1118 0"/><circle cx="12" cy="18" r="1"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Billing</span></a><a href="/app/audit-log" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Audit Log</span></a><a href="/app/settings" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Settings</span></a></div></nav><div class="rail-foot" data-astro-cid-cadiappb><div class="rail-foot-card" data-astro-cid-cadiappb><span class="led led-live" id="rail-status-led" data-astro-cid-cadiappb></span><span class="rail-foot-text" id="rail-status-text" data-astro-cid-cadiappb>Fleet API</span><span class="rail-foot-ver mono" data-astro-cid-cadiappb>v3.8</span></div></div></aside><div class="rail-backdrop" data-sidebar-backdrop hidden data-astro-cid-cadiappb></div><script type="module">(function(){var e=document.getElementById(`app-sidebar`),t=document.querySelector(`[data-sidebar-backdrop]`);if(!e||!t)return;let n=e,r=t;function i(e){e?document.body.style.setProperty(`overflow`,`hidden`,`important`):document.body.style.removeProperty(`overflow`)}function a(){n.setAttribute(`data-sidebar-open`,``),r.removeAttribute(`hidden`),r.offsetWidth,r.setAttribute(`data-sidebar-backdrop-open`,``),i(!0);var e=document.querySelector(`[data-sidebar-toggle]`);e&&e.setAttribute(`aria-expanded`,`true`)}function o(){n.removeAttribute(`data-sidebar-open`),r.removeAttribute(`data-sidebar-backdrop-open`),setTimeout(function(){n.hasAttribute(`data-sidebar-open`)||r.setAttribute(`hidden`,``)},220),i(!1);var e=document.querySelector(`[data-sidebar-toggle]`);e&&e.setAttribute(`aria-expanded`,`false`)}function s(){n.hasAttribute(`data-sidebar-open`)?o():a()}function c(){return n.hasAttribute(`data-sidebar-open`)}window.airouterSidebar={open:a,close:o,toggle:s,isOpen:c},document.addEventListener(`click`,function(e){var t=e.target;(t.closest(`[data-sidebar-close]`)||t.closest(`[data-sidebar-backdrop]`))&&(e.preventDefault(),o())}),document.addEventListener(`keydown`,function(e){e.key===`Escape`&&c()&&o()});let l=null;if(window.addEventListener(`resize`,function(){l&&clearTimeout(l),l=setTimeout(function(){window.innerWidth>=1024&&c()&&o()},120)}),n.addEventListener(`click`,function(e){e.target.closest(`a.rail-item`)&&o()}),location.pathname.startsWith(`/app`)){let e=0,t=setInterval(async()=>{if(e++,e>40)clearInterval(t);else if(window.airApi){clearInterval(t);try{let e=window.airApi,t=function(e,t){let n=document.querySelector(`[data-rail-count="`+e+`"]`);n&&t>=0&&(n.textContent=String(t),n.hidden=!1)},n=window.__railCountCache;if(n){t(`providers`,n.providers),t(`combos`,n.combos),t(`keys`,n.keys);return}let r=await e.airAdmin(`providers.list`),i=await e.airAdmin(`combos.list`),a=await e.airAdmin(`keys.list`),o=(r&&r.ok&&r.result&&r.result.providers||[]).length,s=(i&&i.ok&&i.result&&(i.result.combos||i.result.items)||[]).length,c=(a&&a.ok&&a.result&&(a.result.keys||a.result.items)||[]).length;t(`providers`,o),t(`combos`,s),t(`keys`,c),window.__railCountCache={providers:o,combos:s,keys:c};let l=document.getElementById(`rail-status-led`),u=document.getElementById(`rail-status-text`);l&&u&&(r&&r.ok?u.textContent=`Fleet API online`:(l.className=`led led-red`,u.textContent=`Fleet unreachable`))}catch{}}},120)}})();</script><main class="app-main app-main-shell" data-astro-cid-7xoob3d3><section style="padding:1rem 0"><a class="pv-back" href="/app/providers"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Back to providers</a><div id="pv-header" class="pv-header"><div class="empty-shell">Loading provider…</div></div><div class="tab-bar" id="pv-tabs" role="tablist" aria-label="Provider management sections"><button type="button" class="tab-btn" id="pv-tab-overview" role="tab" aria-selected="true" aria-controls="pv-pane-overview">Overview</button><button type="button" class="tab-btn" id="pv-tab-models" role="tab" aria-selected="false" aria-controls="pv-pane-models">Models<span class="cnt" id="pv-cnt-models">0</span></button><button type="button" class="tab-btn" id="pv-tab-keys" role="tab" aria-selected="false" aria-controls="pv-pane-keys">Keys<span class="cnt" id="pv-cnt-keys">0</span></button><button type="button" class="tab-btn" id="pv-tab-routing" role="tab" aria-selected="false" aria-controls="pv-pane-routing">Routing<span class="cnt" id="pv-cnt-routing">0</span></button></div><!-- ============ OVERVIEW ============ --><div id="pv-pane-overview" role="tabpanel" aria-labelledby="pv-tab-overview"><div class="pv-grid-2"><section class="panel panel-pad"><p class="kicker">Identity</p><div id="pv-identity"></div></section><section class="panel panel-pad"><p class="kicker">Runtime</p><div id="pv-runtime"></div></section></div><section class="panel" style="margin-top:0.9rem"><div class="panel-head"><h3>Combos routing through this provider</h3><a class="btn btn-ghost btn-sm" href="/app/combos">Open combos</a></div><div class="panel-pad" id="pv-combos"><p class="pv-muted">Loading…</p></div></section></div><!-- ============ MODELS ============ --><div id="pv-pane-models" role="tabpanel" aria-labelledby="pv-tab-models" hidden><div class="pv-grid-2"><section class="panel" style="overflow:hidden"><div class="panel-head"><h3>Model list</h3><div style="display:flex;gap:0.4rem;align-items:center"><button type="button" class="btn btn-secondary btn-sm" id="pv-sync-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M21 12a9 9 0 11-3-7l3 3"/><path d="M21 4v5h-5"/></svg>Sync upstream</button></div></div><div class="panel-pad" id="pv-models"><p class="pv-muted">Loading models…</p></div></section><section class="panel panel-pad"><p class="kicker">Add Model</p><p class="pv-muted" style="margin:0.2rem 0 0.8rem">Pins an extra model id onto this provider's live route (stored on the credential row).</p><form id="pv-add-model" class="pv-form"><div class="pv-field"><label class="field-label" for="pv-model-id">Model id</label><input id="pv-model-id" name="id" type="text" required placeholder="e.g., gpt-4o-mini" class="field-input"></div><div class="pv-field"><label class="field-label" for="pv-model-name">Display name</label><input id="pv-model-name" name="name" type="text" placeholder="e.g., GPT-4o Mini" class="field-input"></div><button type="submit" class="btn btn-primary btn-sm">Add model</button><p id="pv-model-error" class="field-error" hidden></p></form></section></div></div><!-- ============ KEYS ============ --><div id="pv-pane-keys" role="tabpanel" aria-labelledby="pv-tab-keys" hidden><div class="pv-grid-2"><section class="panel panel-pad" id="pv-key-panel"><p class="kicker">Credential</p><div id="pv-key-state"><p class="pv-muted">Loading…</p></div></section><section class="panel panel-pad"><p class="kicker" id="pv-keyform-kicker">Update Credential</p><div id="pv-key-forms"><p class="pv-muted">Loading…</p></div></section></div></div><!-- ============ ROUTING ============ --><div id="pv-pane-routing" role="tabpanel" aria-labelledby="pv-tab-routing" hidden><div class="pv-grid-2"><section class="panel" style="overflow:hidden"><div class="panel-head"><h3>Per-provider chains</h3></div><div class="panel-pad" id="pv-rules"><p class="pv-muted">Loading…</p></div></section><section class="panel panel-pad"><p class="kicker">New Chain</p><p class="pv-muted" style="margin:0.2rem 0 0.8rem">Creates a named combo whose first leg is this provider's model — the honest fleet contract (combos ARE the routing rules on this engine).</p><form id="pv-add-rule" class="pv-form"><div class="pv-field"><label class="field-label" for="pv-rule-name">Chain name (combo alias)</label><input id="pv-rule-name" name="name" type="text" required placeholder="e.g., nightly-summary" class="field-input"></div><div class="pv-field"><label class="field-label" for="pv-rule-model">First leg model</label><select id="pv-rule-model" name="model" class="field-select" required></select></div><div class="pv-field"><label class="field-label" for="pv-rule-strategy">Strategy</label><select id="pv-rule-strategy" name="strategy" class="field-select"><option value="failover">Failover (ordered chain)</option><option value="round-robin">Round Robin (rotating chain)</option></select></div><button type="submit" class="btn btn-primary btn-sm">Create chain</button><p id="pv-rule-error" class="field-error" hidden></p></form></section></div></div></section></main></div><nav class="dock" aria-label="Primary" data-astro-cid-rsd2ja6b><div class="dock-inner" data-astro-cid-rsd2ja6b><a href="/app/dashboard" class="dock-tab active" aria-current="page" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 12L12 3l9 9"/><path d="M5 10v10h14V10"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Home</span></a><a href="/app/playground" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 11l2 2 4-4"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Play</span></a><a href="/app/combos" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Combos</span></a><a href="/app/providers" class="dock-tab active" aria-current="page" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Providers</span></a><a href="/app/api-keys" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="7" cy="15" r="3"/><path d="M10 12l9-9"/><path d="M16 6l3 3"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Keys</span></a><a href="/app/profile" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Account</span></a></div></nav></body></html><script type="module" src="/_astro/view.astro_astro_type_script_index_0_lang.pH-M2NJK.js"></script><script>
+  (function () {
+    var pid = new URLSearchParams(location.search).get('id') || '';
+
+    var state = {
+      row: null,      // registered row (providers.list hit)
+      cat: null,      // builtin catalog entry (builtin.list hit)
+      combos: [],
+      rules: [],
+      testing: {}
+    };
+
+    function $(id) { return document.getElementById(id); }
+    function val(id) { var el = document.getElementById(id); return el && typeof el.value === 'string' ? el.value : ''; }
+    function escapeHtml(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    function initials(name) {
+      if (!name) return '?';
+      return String(name).split(/[\s-]+/).slice(0, 2).map(function (w) { return w.charAt(0).toUpperCase(); }).join('');
+    }
+    function categoryLabel(cat) {
+      var map = { gateway: 'Gateway', inference: 'Inference', enterprise: 'Enterprise', noauth: 'No-auth', specialty: 'Specialty', 'self-hosted': 'Self-hosted', custom: 'Custom' };
+      return map[cat] || cat || 'Provider';
+    }
+    function brandColor(cat) {
+      var map = { gateway: '#0a3d26', inference: '#05b34d', enterprise: '#0f766e', noauth: '#f2b91c', specialty: '#b7791f', 'self-hosted': '#46564d', custom: '#05b34d' };
+      return map[cat] || '#05b34d';
+    }
+    function showToast(type, msg) {
+      if (window.showToast) window.showToast({ type: type, message: msg });
+    }
+    function fmtTime(ts) {
+      if (!ts) return '';
+      try { var d = new Date(ts); if (isNaN(d.getTime())) return String(ts); return d.toLocaleString(); } catch (e) { return String(ts); }
+    }
+
+    // ── resolution ──
+    function resolve(rowList, catList) {
+      var row = null, cat = null;
+      for (var i = 0; i < rowList.length; i++) {
+        var r = rowList[i];
+        if (String(r.id) === pid || String(r.name).toLowerCase() === pid.toLowerCase()) { row = r; break; }
+      }
+      for (var c = 0; c < catList.length; c++) {
+        var b = catList[c];
+        if (String(b.id) === pid || String(b.name).toLowerCase() === pid.toLowerCase()) { cat = b; break; }
+      }
+      // A row whose builtinId points at a catalog entry but whose id was used
+      // in the link — backfill the catalog entry for richer metadata.
+      if (row && row.builtinId && !cat) {
+        for (var k = 0; k < catList.length; k++) {
+          if (String(catList[k].id) === String(row.builtinId)) { cat = catList[k]; break; }
+        }
+      }
+      return { row: row, cat: cat };
+    }
+
+    function effName() {
+      return (state.row && state.row.name) || (state.cat && state.cat.name) || pid;
+    }
+    function effModels() {
+      if (state.row && Array.isArray(state.row.models) && state.row.models.length) return state.row.models;
+      if (state.cat) {
+        var im = state.cat.instance && Array.isArray(state.cat.instance.models) && state.cat.instance.models.length ? state.cat.instance.models : null;
+        return im || state.cat.models || [];
+      }
+      return [];
+    }
+    function effDialect() {
+      return (state.row && state.row.dialect) || (state.cat && state.cat.dialect) || 'openai';
+    }
+    function effBaseUrl() {
+      return (state.row && state.row.baseUrl) || (state.cat && ((state.cat.instance && state.cat.instance.baseUrl) || state.cat.baseUrl)) || '';
+    }
+    function effState() {
+      if (state.row) {
+        if (state.row.enabled === false) return 'disabled';
+        if (state.row.apiKeyMasked || (state.cat && (state.cat.keyless || state.cat.active))) return 'active';
+        return 'needskey';
+      }
+      if (state.cat) return state.cat.active ? 'active' : 'catalog';
+      return 'catalog';
+    }
+    function isBuiltin() {
+      return !!(state.cat || (state.row && state.row.builtinId));
+    }
+    function builtinId() {
+      return (state.cat && state.cat.id) || (state.row && state.row.builtinId) || null;
+    }
+
+    // ── renderers ──
+    function renderHeader() {
+      var name = effName();
+      var st = effState();
+      var pill;
+      if (st === 'active') pill = '<span class="status-pill ok"><span class="led led-live"></span>Active</span>';
+      else if (st === 'needskey') pill = '<span class="status-pill warn"><span class="led led-gold"></span>Needs key</span>';
+      else if (st === 'disabled') pill = '<span class="status-pill mute"><span class="led led-off"></span>Disabled</span>';
+      else pill = '<span class="status-pill mute"><span class="led led-off"></span>Catalog only</span>';
+
+      var masked = (state.row && state.row.apiKeyMasked) || (state.cat && state.cat.instance && state.cat.instance.apiKeyMasked) || null;
+
+      var html = '';
+      html += '<div class="pv-header-top">';
+      html += '<div class="pv-logo" style="background:' + brandColor(state.cat ? state.cat.category : 'custom') + '">' + escapeHtml(initials(name)) + '</div>';
+      html += '<div class="pv-titles">';
+      html += '<h1 class="pv-name">' + escapeHtml(name) + ' ' + pill + '</h1>';
+      if (state.cat && state.cat.label && state.cat.label !== name) html += '<p class="pv-label">' + escapeHtml(state.cat.label) + '</p>';
+      html += '<div class="pv-chips">';
+      html += '<span class="pv-chip">' + escapeHtml(categoryLabel(state.cat ? state.cat.category : 'custom')) + '</span>';
+      html += '<span class="pv-chip">dialect: ' + escapeHtml(effDialect()) + '</span>';
+      if (isBuiltin()) html += '<span class="pv-chip">built-in codebase catalog</span>';
+      else html += '<span class="pv-chip">org custom</span>';
+      if (state.cat && state.cat.keyless) html += '<span class="pv-chip" style="color:var(--accent-hover)">keyless</span>';
+      html += '</div>';
+      html += '</div>';
+      html += '<div class="pv-actions">';
+      html += '<button type="button" class="btn btn-secondary btn-sm" id="pv-test-btn">Test provider</button>';
+      html += '<button type="button" class="btn btn-secondary btn-sm" id="pv-sync-top">Sync models</button>';
+      if (state.row) {
+        html += (state.row.enabled === false)
+          ? '<button type="button" class="btn btn-primary btn-sm" id="pv-enable-btn">Enable</button>'
+          : '<button type="button" class="btn btn-ghost btn-sm" id="pv-disable-btn">Disable</button>';
+        html += '<button type="button" class="btn btn-danger btn-sm" id="pv-delete-btn">Delete</button>';
+      } else if (state.cat) {
+        html += '<button type="button" class="btn btn-ghost btn-sm" id="pv-reset-btn">Reset config</button>';
+      }
+      html += '</div>';
+      html += '</div>';
+      html += '<div class="pv-meta">';
+      html += '<div class="pv-meta-row"><span class="pv-meta-key">Base URL</span><span class="pv-meta-val mono">' + escapeHtml(effBaseUrl() || '(not set)') + '</span></div>';
+      html += '<div class="pv-meta-row"><span class="pv-meta-key">Models</span><span class="pv-meta-val mono">' + effModels().length + '</span></div>';
+      html += '<div class="pv-meta-row"><span class="pv-meta-key">API key</span><span class="pv-meta-val mono">' + (masked ? escapeHtml(masked) : (state.cat && state.cat.keyless ? 'keyless — no key needed' : (st === 'catalog' ? '(not configured)' : 'sealed'))) + '</span></div>';
+      html += '<div class="pv-meta-row"><span class="pv-meta-key">Updated</span><span class="pv-meta-val">' + escapeHtml(fmtTime((state.row && state.row.updatedAt) || (state.cat && state.cat.instance && state.cat.instance.updatedAt))) + '</span></div>';
+      html += '</div>';
+      $('pv-header').innerHTML = html;
+      wireHeader();
+    }
+
+    function wireHeader() {
+      var t = $('pv-test-btn');
+      if (t) t.addEventListener('click', async function () {
+        var models = effModels();
+        if (!models.length) { showToast('error', 'No models to test yet — sync models first.'); return; }
+        t.disabled = true; t.textContent = 'Testing…';
+        try {
+          var r;
+          if (state.row) r = await window.airApi.airProv('credentials.test-model', { id: state.row.id, model: models[0] });
+          else if (builtinId()) r = await window.airApi.airProv('builtin.test-model', { id: builtinId(), model: models[0] });
+          else { showToast('error', 'Configure this provider first.'); return; }
+          if (r && r.ok && r.result && r.result.ok) {
+            showToast('success', models[0] + ' answered ready in ' + (r.result.ms != null ? r.result.ms + 'ms' : 'ok') + '.');
+          } else {
+            var j = (r && r.result) || {};
+            showToast('error', 'Test failed: ' + (j.error || (r && r.error) || 'unknown error'));
+          }
+        } catch (e) { showToast('error', e.message || 'Network error'); }
+        finally { t.disabled = false; t.textContent = 'Test provider'; }
+      });
+      var s = $('pv-sync-top');
+      if (s) s.addEventListener('click', syncModels);
+      var en = $('pv-enable-btn');
+      if (en) en.addEventListener('click', async function () {
+        en.disabled = true;
+        try {
+          var r = await window.airApi.airAdmin('credentials.update', { id: state.row.id, enabled: true });
+          if (r.ok) { showToast('success', 'Provider enabled — combos can dial it again.'); await boot(true); }
+          else showToast('error', r.error || 'Failed to enable.');
+        } catch (e) { showToast('error', e.message); }
+        finally { en.disabled = false; }
+      });
+      var di = $('pv-disable-btn');
+      if (di) di.addEventListener('click', async function () {
+        di.disabled = true;
+        try {
+          var r = await window.airApi.airAdmin('credentials.update', { id: state.row.id, enabled: false });
+          if (r.ok) { showToast('success', 'Provider disabled — every leg referencing it now fails over honestly.'); await boot(true); }
+          else showToast('error', r.error || 'Failed to disable.');
+        } catch (e) { showToast('error', e.message); }
+        finally { di.disabled = false; }
+      });
+      var del = $('pv-delete-btn');
+      if (del) del.addEventListener('click', async function () {
+        if (!confirm('Delete provider "' + effName() + '"? Combos referencing it will fail over to their next legs.')) return;
+        del.disabled = true;
+        try {
+          var r = await window.airApi.airAdmin('credentials.delete', { id: state.row.id });
+          if (r.ok) { showToast('success', 'Provider deleted.'); location.href = '/app/providers'; }
+          else showToast('error', r.error || 'Failed to delete.');
+        } catch (e) { showToast('error', e.message); }
+        finally { del.disabled = false; }
+      });
+      var rs = $('pv-reset-btn');
+      if (rs) rs.addEventListener('click', async function () {
+        if (!confirm('Reset the instance configuration for "' + effName() + '"? The key and endpoint overrides are removed (the catalog entry stays).')) return;
+        rs.disabled = true;
+        try {
+          var r = await window.airApi.airAdmin('builtin.delete', { id: builtinId() });
+          if (r.ok) { showToast('success', 'Instance configuration reset.'); await boot(true); }
+          else showToast('error', r.error || 'Failed to reset.');
+        } catch (e) { showToast('error', e.message); }
+        finally { rs.disabled = false; }
+      });
+    }
+
+    function renderOverview() {
+      var cat = state.cat;
+      var descText = (cat && cat.description) || (cat ? 'Built into the server codebase catalog — always present, never lost on redeploy.' : (state.row && state.row.description) || 'Org-added custom OpenAI-compatible upstream.');
+      var idHtml = '<div class="pv-info-list">';
+      idHtml += '<div class="pv-info-row"><span class="pv-info-k">Description</span><span class="pv-info-v">' + escapeHtml(descText) + '</span></div>';
+      if (cat && cat.docsUrl) idHtml += '<div class="pv-info-row"><span class="pv-info-k">Docs</span><span class="pv-info-v"><a href="' + escapeHtml(cat.docsUrl) + '" target="_blank" rel="noopener">' + escapeHtml(cat.docsUrl) + '</a></span></div>';
+      if (cat && cat.keyUrl) idHtml += '<div class="pv-info-row"><span class="pv-info-k">Get a key</span><span class="pv-info-v"><a href="' + escapeHtml(cat.keyUrl) + '" target="_blank" rel="noopener">' + escapeHtml(cat.keyUrl) + '</a></span></div>';
+      if (cat && cat.website) idHtml += '<div class="pv-info-row"><span class="pv-info-k">Website</span><span class="pv-info-v"><a href="' + escapeHtml(cat.website) + '" target="_blank" rel="noopener">' + escapeHtml(cat.website) + '</a></span></div>';
+      idHtml += '<div class="pv-info-row"><span class="pv-info-k">Source</span><span class="pv-info-v">' + (isBuiltin() ? 'Built into the server codebase (always present)' : 'Provider mesh (org-added)') + '</span></div>';
+      idHtml += '</div>';
+      $('pv-identity').innerHTML = idHtml;
+
+      var di = (cat && cat.dialectInfo) || null;
+      var rtHtml = '<div class="pv-info-list">';
+      rtHtml += '<div class="pv-info-row"><span class="pv-info-k">Registered on live router</span><span class="pv-info-v">' + (state.row ? 'Yes — id ' + escapeHtml(state.row.id) : 'No — configure a key/base URL to register') + '</span></div>';
+      rtHtml += '<div class="pv-info-row"><span class="pv-info-k">API format</span><span class="pv-info-v mono">' + escapeHtml(effDialect()) + '</span></div>';
+      if (di) {
+        rtHtml += '<div class="pv-info-row"><span class="pv-info-k">Dialect shape</span><span class="pv-info-v">' + escapeHtml(di.shape || '') + (di.streaming ? ' · streaming: ' + escapeHtml(di.streaming) : '') + '</span></div>';
+      }
+      if (state.row) {
+        rtHtml += '<div class="pv-info-row"><span class="pv-info-k">Weight</span><span class="pv-info-v mono">' + escapeHtml(String(state.row.weight != null ? state.row.weight : 1)) + '</span></div>';
+        rtHtml += '<div class="pv-info-row"><span class="pv-info-k">Seeded from env</span><span class="pv-info-v">' + (state.row.seededFromEnv ? 'Yes (fleet seed key)' : 'No') + '</span></div>';
+      }
+      rtHtml += '</div>';
+      $('pv-runtime').innerHTML = rtHtml;
+    }
+
+    function renderModels() {
+      var models = effModels();
+      var cnt = $('pv-cnt-models');
+      if (cnt) cnt.textContent = String(models.length);
+      var box = $('pv-models');
+      if (!box) return;
+      if (!models.length) {
+        box.innerHTML = '<p class="pv-muted">No models on this provider yet. Use "Sync upstream" to pull the live model list from the provider.</p>';
+      } else {
+        var html = '';
+        for (var i = 0; i < models.length; i++) {
+          var m = typeof models[i] === 'string' ? models[i] : (models[i].id || '');
+          if (!m) continue;
+          var low = String(m).toLowerCase();
+          var isFree = /free|:ft$/.test(low);
+          html += '<div class="pv-model-row">';
+          html += '<span class="pv-model-dot' + (state.row ? '' : ' catalog') + '"></span>';
+          html += '<span class="pv-model-id" title="' + escapeHtml(m) + '">' + escapeHtml(m) + '</span>';
+          if (isFree) html += '<span class="pv-model-tag free">free</span>';
+          if (!state.row) html += '<span class="pv-model-tag">catalog</span>';
+          var tb = state.testing[m];
+          if (tb === 'pass') html += '<span class="pv-test-badge pass">pass</span>';
+          else if (tb === 'fail') html += '<span class="pv-test-badge fail">fail</span>';
+          html += '<button type="button" class="btn btn-ghost btn-sm pv-model-test" data-model="' + escapeHtml(m) + '">Test</button>';
+          if (state.row) html += '<button type="button" class="icon-btn danger pv-model-del" data-model="' + escapeHtml(m) + '" title="Remove model from route" aria-label="Remove model"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6"/></svg></button>';
+          html += '</div>';
+        }
+        box.innerHTML = html;
+      }
+      // Model select in the routing chain form.
+      var sel = $('pv-rule-model');
+      if (sel) {
+        if (!models.length) {
+          sel.innerHTML = '<option value="">(sync models first)</option>';
+          sel.disabled = true;
+        } else {
+          sel.disabled = false;
+          var opts = '';
+          for (var j = 0; j < models.length; j++) {
+            var mm = typeof models[j] === 'string' ? models[j] : (models[j].id || '');
+            opts += '<option value="' + escapeHtml(mm) + '">' + escapeHtml(mm) + '</option>';
+          }
+          sel.innerHTML = opts;
+        }
+      }
+      wireModels();
+    }
+
+    function wireModels() {
+      var box = $('pv-models');
+      if (!box) return;
+      box.querySelectorAll('.pv-model-test').forEach(function (btn) {
+        btn.addEventListener('click', async function () {
+          var model = btn.getAttribute('data-model');
+          btn.disabled = true; btn.textContent = 'Testing…';
+          try {
+            var r;
+            if (state.row) r = await window.airApi.airProv('credentials.test-model', { id: state.row.id, model: model });
+            else if (builtinId()) r = await window.airApi.airProv('builtin.test-model', { id: builtinId(), model: model });
+            else { showToast('error', 'Configure this provider first.'); return; }
+            if (r && r.ok && r.result && r.result.ok) {
+              state.testing[model] = 'pass';
+              showToast('success', model + ' passed in ' + (r.result.ms != null ? r.result.ms + 'ms' : '') + '.');
+            } else {
+              state.testing[model] = 'fail';
+              var j = (r && r.result) || {};
+              showToast('error', model + ' failed: ' + (j.error || (r && r.error) || 'unknown'));
+            }
+          } catch (e) { showToast('error', e.message || 'Network error'); }
+          finally { btn.disabled = false; btn.textContent = 'Test'; renderModels(); }
+        });
+      });
+      box.querySelectorAll('.pv-model-del').forEach(function (btn) {
+        btn.addEventListener('click', async function () {
+          var model = btn.getAttribute('data-model');
+          if (!confirm('Remove "' + model + '" from this provider\'s route?')) return;
+          btn.disabled = true;
+          try {
+            var r = await window.airApi.airAdmin('credentials.custom-models.remove', { id: state.row.id, modelId: model });
+            if (r.ok) { showToast('success', 'Model removed from the route.'); await boot(true); }
+            else showToast('error', r.error || 'Failed to remove model.');
+          } catch (e) { showToast('error', e.message); }
+        });
+      });
+    }
+
+    async function syncModels() {
+      var s = $('pv-sync-top');
+      var busy = s || null;
+      if (busy) { busy.disabled = true; busy.textContent = 'Syncing…'; }
+      try {
+        var r;
+        if (state.row) r = await window.airApi.airProv('credentials.sync-models', { id: state.row.id });
+        else if (builtinId()) r = await window.airApi.airProv('builtin.sync-models', { id: builtinId() });
+        else { showToast('error', 'Configure this provider first.'); return; }
+        if (r && r.ok) {
+          var j = r.result || {};
+          showToast('success', 'Synced ' + (j.count != null ? j.count + ' models' : 'models') + ' from the upstream.');
+          await boot(true);
+        } else {
+          showToast('error', (r && r.error) || 'Sync failed (the upstream may not expose /models).');
+        }
+      } catch (e) { showToast('error', e.message || 'Network error'); }
+      finally { if (busy) { busy.disabled = false; busy.textContent = 'Sync models'; } }
+    }
+
+    function renderKeys() {
+      var st = effState();
+      var cnt = $('pv-cnt-keys');
+      var boxState = $('pv-key-state');
+      var boxForms = $('pv-key-forms');
+      if (!boxState || !boxForms) return;
+
+      var masked = (state.row && state.row.apiKeyMasked) || (state.cat && state.cat.instance && state.cat.instance.apiKeyMasked) || null;
+      if (cnt) cnt.textContent = masked ? '1' : (state.cat && state.cat.keyless ? '0' : (st === 'catalog' ? '0' : '1'));
+
+      var html = '';
+      if (state.cat && state.cat.keyless && !masked) {
+        html += '<p class="pv-muted">This provider is <strong>keyless</strong> — its public endpoints need no API key. Nothing to manage here.</p>';
+        boxState.innerHTML = html;
+        boxForms.innerHTML = '<p class="pv-muted">Keyless providers register automatically with an empty key; only the model list and base URL apply (Models tab).</p>';
+        $('pv-keyform-kicker').textContent = 'Keyless';
+        return;
+      }
+      if (masked) {
+        var keyName = (state.row && state.row.keyLabel) || (state.cat && state.cat.instance && state.cat.instance.keyLabel) || 'Primary key';
+        html += '<div class="pv-key-card">';
+        html += '<span class="pv-key-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 11-7.778 7.778 5.5 5.5 0 017.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3"/></svg></span>';
+        html += '<div class="pv-key-body">';
+        html += '<p class="pv-key-name">' + escapeHtml(keyName) + '</p>';
+        html += '<p class="pv-key-meta">' + escapeHtml(masked) + '</p>';
+        html += '</div>';
+        html += '<span class="status-pill ok"><span class="led led-live"></span>Sealed</span>';
+        html += '</div>';
+        html += '<p class="pv-muted">The key is vault-sealed server-side and never leaves the router. Rename or replace it below.</p>';
+        boxState.innerHTML = html;
+
+        var forms = '<form id="pv-rekey" class="pv-form">';
+        forms += '<div class="pv-field"><label class="field-label" for="pv-rekey-name">Key name</label>';
+        forms += '<input id="pv-rekey-name" type="text" placeholder="e.g., Primary key, Backup key, Workload A" class="field-input" value="' + escapeHtml(keyName) + '" /></div>';
+        forms += '<div class="pv-field"><label class="field-label" for="pv-rekey-key">Replace API key</label>';
+        forms += '<input id="pv-rekey-key" type="password" placeholder="Paste the new API key (leave empty to rename only)" class="field-input" autocomplete="off" /></div>';
+        forms += '<button type="submit" class="btn btn-primary btn-sm">Save key</button>';
+        forms += '<p id="pv-rekey-error" class="field-error" hidden></p></form>';
+        boxForms.innerHTML = forms;
+        $('pv-keyform-kicker').textContent = 'Manage Key';
+        $('pv-rekey').addEventListener('submit', async function (e) {
+          e.preventDefault();
+          var err = $('pv-rekey-error');
+          err.hidden = true;
+          var key = String(val('pv-rekey-key') || '').trim();
+          var newName = String(val('pv-rekey-name') || '').trim();
+          if (!key && !newName) return;
+          if (!key && newName === keyName) return;
+          var body = { id: state.row.id };
+          if (newName && newName !== keyName) body.keyLabel = newName;
+          if (key) body.apiKey = key;
+          try {
+            var r = await window.airApi.airAdmin('credentials.update', body);
+            if (r.ok) { showToast('success', key ? 'New key sealed — the router hot-swaps it on the next hydration.' : 'Key renamed.'); var rk = $('pv-rekey-key'); if (rk) rk.value = ''; await boot(true); }
+            else { err.textContent = r.error || 'Failed to save key.'; err.hidden = false; }
+          } catch (ex) { err.textContent = ex.message || 'Network error'; err.hidden = false; }
+        });
+        return;
+      }
+      if (state.cat) {
+        // Catalog-only builtin (or configured without a key): activation form.
+        html += '<div class="pv-key-card">';
+        html += '<span class="pv-key-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></span>';
+        html += '<div class="pv-key-body">';
+        html += '<p class="pv-key-name">No credential yet</p>';
+        html += '<p class="pv-key-meta">This catalog entry ships with the codebase and is not configured on this instance.</p>';
+        html += '</div>';
+        html += '<span class="status-pill mute"><span class="led led-off"></span>Catalog</span>';
+        html += '</div>';
+        html += '<p class="pv-muted">Paste the API key (and, for self-hosted entries, the endpoint) to activate this provider on the live router.</p>';
+        boxState.innerHTML = html;
+
+        // 1448 AH custom-UI directive: providers with setupFields (e.g.
+        // Cloudflare Workers AI = API token + Account ID) render those extra
+        // inputs; the base URL is composed from the catalog's baseUrlTemplate.
+        var setupFields = (state.cat.setupFields && state.cat.setupFields.length) ? state.cat.setupFields : null;
+        var act = '<form id="pv-activate" class="pv-form">';
+        act += '<div class="pv-field"><label class="field-label" for="pv-act-keyname">Key name</label>';
+        act += '<input id="pv-act-keyname" type="text" placeholder="e.g., Primary key" class="field-input" value="Primary key" /></div>';
+        if (setupFields) {
+          for (var sf = 0; sf < setupFields.length; sf++) {
+            var f = setupFields[sf];
+            act += '<div class="pv-field"><label class="field-label" for="pv-act-sf-' + escapeHtml(f.id) + '">' + escapeHtml(f.label) + '</label>';
+            act += '<input id="pv-act-sf-' + escapeHtml(f.id) + '" type="text" placeholder="' + escapeHtml(f.placeholder || '') + '" class="field-input" />';
+            if (f.help) act += '<p class="field-desc">' + escapeHtml(f.help) + '</p>';
+            act += '</div>';
+          }
+          if (state.cat.baseUrlTemplate) {
+            act += '<div class="pv-field"><label class="field-label" for="pv-act-base">Composed API base URL</label>';
+            act += '<input id="pv-act-base" type="url" readonly class="field-input" placeholder="fills from the fields above" /><p class="field-desc">Composed automatically from ' + escapeHtml(state.cat.baseUrlTemplate) + '</p></div>';
+          }
+        }
+        act += '<div class="pv-field"><label class="field-label" for="pv-act-key">API key</label>';
+        act += '<input id="pv-act-key" type="password" required placeholder="Paste your API key" class="field-input" autocomplete="off" /></div>';
+        if (!setupFields && (state.cat.allowPrivate || state.cat.category === 'self-hosted' || !state.cat.baseUrl)) {
+          act += '<div class="pv-field"><label class="field-label" for="pv-act-base">API base URL</label>';
+          act += '<input id="pv-act-base" type="url" required placeholder="https://your-endpoint/v1" class="field-input" /></div>';
+        }
+        act += '<div class="pv-field"><label class="field-label" for="pv-act-weight">Weight</label>';
+        act += '<input id="pv-act-weight" type="number" min="1" value="1" class="field-input" /></div>';
+        act += '<button type="submit" class="btn btn-primary btn-sm">Configure &amp; activate</button>';
+        act += '<p id="pv-act-error" class="field-error" hidden></p></form>';
+        boxForms.innerHTML = act;
+        $('pv-keyform-kicker').textContent = 'Activate';
+        // live-compose the templated base URL (Cloudflare-style setups)
+        var tpl = state.cat.baseUrlTemplate || null;
+        function composeBase() {
+          var out = tpl;
+          if (!out) return null;
+          for (var fi = 0; fi < setupFields.length; fi++) {
+            var ff = setupFields[fi];
+            var el = $('pv-act-sf-' + ff.id);
+            out = String(out).split('{' + ff.id + '}').join(String((el && el.value) || '').trim());
+          }
+          return out;
+        }
+        if (setupFields && tpl) {
+          var composeUpdate = function () { var b = $('pv-act-base'); if (b) b.value = composeBase() || ''; };
+          for (var fj = 0; fj < setupFields.length; fj++) {
+            var fe = $('pv-act-sf-' + setupFields[fj].id);
+            if (fe) fe.addEventListener('input', composeUpdate);
+          }
+        }
+        $('pv-activate').addEventListener('submit', async function (e) {
+          e.preventDefault();
+          var err = $('pv-act-error');
+          err.hidden = true;
+          var body = { id: builtinId(), apiKey: String(val('pv-act-key') || '').trim(), enabled: true };
+          var knEl = $('pv-act-keyname');
+          if (knEl && String(knEl.value || '').trim()) body.keyLabel = String(knEl.value).trim();
+          if (setupFields) {
+            var composed = composeBase();
+            var missing = null;
+            for (var fm = 0; fm < setupFields.length; fm++) {
+              var fel = $('pv-act-sf-' + setupFields[fm].id);
+              if (fel && !String(fel.value || '').trim()) missing = setupFields[fm].label;
+            }
+            if (missing) { err.textContent = missing + ' is required to compose the API base URL.'; err.hidden = false; return; }
+            if (composed) body.baseUrl = composed;
+          } else {
+            var baseEl = $('pv-act-base');
+            if (baseEl) body.baseUrl = String(baseEl.value || '').trim();
+          }
+          var wEl = $('pv-act-weight');
+          if (wEl) body.weight = Number(wEl.value) || 1;
+          try {
+            var r = await window.airApi.airAdmin('builtin.save', body);
+            if (r.ok) { showToast('success', 'Provider activated on the live router.'); await boot(true); }
+            else { err.textContent = r.error || 'Failed to activate.'; err.hidden = false; }
+          } catch (ex) { err.textContent = ex.message || 'Network error'; err.hidden = false; }
+        });
+        return;
+      }
+      boxState.innerHTML = '<p class="pv-muted">No credential stored for this provider.</p>';
+      boxForms.innerHTML = '<p class="pv-muted">Add the provider from the catalog first.</p>';
+    }
+
+    function chainRowHtml(alias, chain) {
+      var steps = '';
+      for (var i = 0; i < chain.length; i++) {
+        steps += '<span class="chain-step"><span class="n">' + (i + 1) + '</span>' + escapeHtml(String(chain[i]).slice(0, 42)) + '</span>';
+        if (i < chain.length - 1) steps += '<span class="chain-arrow"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>';
+      }
+      return steps;
+    }
+
+    function renderCombos() {
+      var name = effName();
+      var low = name.toLowerCase();
+      var using = state.combos.filter(function (c) {
+        var chain = c.chain || [];
+        for (var i = 0; i < chain.length; i++) {
+          var ref = String(chain[i]).toLowerCase();
+          if (ref.indexOf(low + ':') === 0 || ref === low) return true;
+        }
+        return false;
+      });
+      var box = $('pv-combos');
+      if (!box) return;
+      if (!using.length) {
+        box.innerHTML = '<p class="pv-muted">No combos reference <strong>' + escapeHtml(name) + '</strong> yet. Create one in the Routing tab.</p>';
+      } else {
+        var html = '';
+        for (var i = 0; i < using.length; i++) {
+          var c = using[i];
+          html += '<div class="pv-combo-row">';
+          html += '<a class="pv-combo-name" href="/app/combos">' + escapeHtml(c.alias) + '</a>';
+          html += '<div class="chain-row" style="flex:1 1 auto">' + chainRowHtml(c.alias, c.chain) + '</div>';
+          html += '<span class="pv-model-tag">' + escapeHtml(c.strategy || 'failover') + '</span>';
+          html += '</div>';
+        }
+        box.innerHTML = html;
+      }
+      var rc = $('pv-cnt-routing');
+      if (rc) rc.textContent = String(using.length + state.rules.length);
+    }
+
+    function renderRules() {
+      var box = $('pv-rules');
+      if (!box) return;
+      if (!state.rules.length) {
+        box.innerHTML = '<p class="pv-muted">No named chains start from this provider yet.</p>';
+      } else {
+        var html = '';
+        for (var i = 0; i < state.rules.length; i++) {
+          var r = state.rules[i];
+          html += '<div class="pv-rule-row">';
+          html += '<div class="pv-rule-head"><span class="pv-rule-name">' + escapeHtml(r.name) + '</span>';
+          html += '<span class="status-pill mute">' + escapeHtml(r.strategy || 'failover') + '</span></div>';
+          html += '<div class="chain-row">' + chainRowHtml(r.name, r.chain || []) + '</div>';
+          html += '<div class="pv-rule-meta">combo id ' + escapeHtml(String(r.id)) + '</div>';
+          html += '</div>';
+        }
+        box.innerHTML = html;
+      }
+    }
+
+    async function loadRouting() {
+      var results = await Promise.all([
+        window.airApi.airAdmin('combos.list'),
+        window.airApi.airAdmin('routes.list')
+      ]);
+      if (results[0] && results[0].ok) state.combos = ((results[0].result || {}).combos || (results[0].result || {}).items || []);
+      if (results[1] && results[1].ok) {
+        var name = effName();
+        var low = name.toLowerCase();
+        state.rules = (((results[1].result || {}).rules) || []).filter(function (r) {
+          var chain = r.chain || [];
+          for (var i = 0; i < chain.length; i++) {
+            if (String(chain[i]).toLowerCase().indexOf(low + ':') === 0) return true;
+          }
+          return false;
+        });
+      }
+      renderCombos();
+      renderRules();
+    }
+
+    // ── tabs ──
+    var TABS = ['overview', 'models', 'keys', 'routing'];
+    function selectTab(name) {
+      for (var i = 0; i < TABS.length; i++) {
+        var t = TABS[i];
+        var btn = $('pv-tab-' + t);
+        var pane = $('pv-pane-' + t);
+        if (!btn || !pane) continue;
+        var on = t === name;
+        btn.setAttribute('aria-selected', on ? 'true' : 'false');
+        if (on) pane.removeAttribute('hidden'); else pane.setAttribute('hidden', '');
+      }
+      try { history.replaceState(null, '', '#' + name); } catch (e) { /* noop */ }
+    }
+    function wireTabs() {
+      for (var i = 0; i < TABS.length; i++) {
+        (function (t) {
+          var btn = $('pv-tab-' + t);
+          if (btn) btn.addEventListener('click', function () { selectTab(t); });
+        })(TABS[i]);
+      }
+      var hash = (location.hash || '').replace('#', '');
+      if (TABS.indexOf(hash) !== -1) selectTab(hash);
+    }
+
+    // ── forms ──
+    function wireForms() {
+      var am = $('pv-add-model');
+      if (am) am.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var err = $('pv-model-error');
+        err.hidden = true;
+        if (!state.row) {
+          err.textContent = 'Activate this provider first (Keys tab) — models pin onto the live credential row.';
+          err.hidden = false;
+          return;
+        }
+        var fd = new FormData(e.target);
+        var modelId = String(fd.get('id') || '').trim();
+        if (!modelId) return;
+        try {
+          var r = await window.airApi.airAdmin('credentials.custom-models.add', { id: state.row.id, modelId: modelId });
+          if (r.ok) { showToast('success', 'Model "' + modelId + '" pinned.'); e.target.reset(); await boot(true); }
+          else { err.textContent = r.error || 'Failed to add model.'; err.hidden = false; }
+        } catch (ex) { err.textContent = ex.message || 'Network error'; err.hidden = false; }
+      });
+
+      var ar = $('pv-add-rule');
+      if (ar) ar.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var err = $('pv-rule-error');
+        err.hidden = true;
+        var fd = new FormData(e.target);
+        var name = String(fd.get('name') || '').trim();
+        var model = String(fd.get('model') || '').trim();
+        var strategy = String(fd.get('strategy') || 'failover');
+        if (!name || !model) return;
+        if (!state.row) {
+          err.textContent = 'Activate this provider first (Keys tab).';
+          err.hidden = false;
+          return;
+        }
+        try {
+          var r = await window.airApi.airAdmin('routes.create', { route: name, chain: [effName() + ':' + model], strategy: strategy, name: name });
+          if (r.ok) { showToast('success', 'Chain "' + name + '" created.'); e.target.reset(); await boot(true); }
+          else { err.textContent = (r.error || 'Failed to create chain.') + ''; err.hidden = false; }
+        } catch (ex) { err.textContent = ex.message || 'Network error'; err.hidden = false; }
+      });
+    }
+
+    async function boot(skipGate) {
+      if (!pid) {
+        $('pv-header').innerHTML = '<div class="empty-shell">No provider id in the URL. <a href="/app/providers">Back to providers</a>.</div>';
+        return;
+      }
+      try {
+        var results = await Promise.all([
+          window.airApi.airAdmin('providers.list'),
+          window.airApi.airProv('builtin.list')
+        ]);
+        var rowList = results[0] && results[0].ok ? ((results[0].result || {}).providers || []) : [];
+        var catList = results[1] && results[1].ok ? ((results[1].result || {}).items || []) : [];
+        var found = resolve(rowList, catList);
+        state.row = found.row;
+        state.cat = found.cat;
+        if (!state.row && !state.cat) {
+          $('pv-header').innerHTML = '<div class="empty-shell">Provider "' + escapeHtml(pid) + '" not found in the mesh. <a href="/app/providers">Back to providers</a>.</div>';
+          return;
+        }
+        renderHeader();
+        renderOverview();
+        renderModels();
+        renderKeys();
+        renderCombos();
+        renderRules();
+        await loadRouting();
+      } catch (e) {
+        console.error(e);
+        $('pv-header').innerHTML = '<div class="empty-shell">Could not reach the fleet API. Refresh to retry.</div>';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      wireTabs();
+      wireForms();
+      boot();
+    });
+  })();
+</script>

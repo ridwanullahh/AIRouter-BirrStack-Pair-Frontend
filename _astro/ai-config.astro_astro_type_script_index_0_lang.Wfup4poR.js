@@ -1,0 +1,1 @@
+import{t as e}from"./air-api.DHAW9Dsf.js";window.airApi={airAdmin:e};

@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="theme-color" content="#05B34D"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><!-- BismiLLAH (pair era): fleet API base from /app-config.js — generated at package time, editable in the CF dashboard --><script src="/app-config.js"></script><meta name="generator" content="Astro v7.4.7"><title>Sign up — AIRouter</title><meta name="description" content="AIRouter"><script>
+(function () {
+  try {
+    var stored = localStorage.getItem('airouter-theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = stored || (prefersDark ? 'dark' : 'light');
+    var root = document.documentElement;
+    root.classList.remove('light', 'dark');
+    root.classList.add(theme);
+    root.dataset.theme = theme;
+    root.style.colorScheme = theme;
+  } catch (e) {
+    document.documentElement.classList.add('light');
+  }
+})();
+</script><script>window.__AIR_RUNTIME__ = {"LB_BASE":"https://birrstack-server-fleet.onrender.com/airouter","LB_PROJECT":"airouter-beta"};</script><link rel="stylesheet" href="/_astro/Toast.n4wNSFYC.css"><style>.field[data-astro-cid-fjkzq7wa]{font-family:var(--font-sans);flex-direction:column;gap:.4rem;display:flex}.field-label[data-astro-cid-fjkzq7wa]{color:var(--text);font-size:.85rem;font-weight:600}.field-required[data-astro-cid-fjkzq7wa]{color:var(--danger);margin-left:.25rem}.field-input[data-astro-cid-fjkzq7wa]{width:100%;color:var(--text);background:var(--surface);border:1px solid var(--border);transition:border-color var(--motion-fast), box-shadow var(--motion-fast);-webkit-appearance:none;border-radius:.75rem;padding:.65rem .85rem;font-family:inherit;font-size:.95rem}.field-input[data-astro-cid-fjkzq7wa]::placeholder{color:var(--text-subtle)}.field-input[data-astro-cid-fjkzq7wa]:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft);outline:none}.field-input[data-astro-cid-fjkzq7wa]:disabled{opacity:.55;cursor:not-allowed}.field-input[data-astro-cid-fjkzq7wa].error{border-color:var(--danger)}.field-input[data-astro-cid-fjkzq7wa].error:focus{box-shadow:0 0 0 3px var(--danger-soft)}.field-desc[data-astro-cid-fjkzq7wa]{color:var(--text-muted);margin:0;font-size:.78rem}.field-desc[data-astro-cid-fjkzq7wa].error{color:var(--danger)}
+.card[data-astro-cid-mx574jlw]{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);color:var(--text);transition:border-color var(--motion-base), box-shadow var(--motion-base), transform var(--motion-fast);text-decoration:none;display:block;position:relative}.padded[data-astro-cid-mx574jlw]{padding:1.25rem}.highlight[data-astro-cid-mx574jlw]{background:linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(135deg, var(--primary), var(--accent)) border-box;border:1px solid #0000}.hoverable[data-astro-cid-mx574jlw]:hover{border-color:var(--primary);box-shadow:var(--shadow-elevated);transform:translateY(-1px)}
+.auth-wrap[data-astro-cid-td4dx74f]{background:radial-gradient(900px 500px at 70% -10%, #f2b91c26, transparent 60%), radial-gradient(700px 500px at 10% 110%, #05b34d26, transparent 60%), var(--bg);justify-content:center;align-items:center;min-height:100vh;padding:1rem;display:flex}.auth-card-wrap[data-astro-cid-td4dx74f]{flex-direction:column;align-items:center;gap:1.5rem;width:100%;max-width:28rem;display:flex}.brand-link[data-astro-cid-td4dx74f]{color:var(--text);font-weight:700;font-family:var(--font-display);align-items:center;gap:.5rem;font-size:1.15rem;text-decoration:none;display:inline-flex}.auth-card[data-astro-cid-td4dx74f]{width:100%}.auth-title[data-astro-cid-td4dx74f]{font-family:var(--font-display);letter-spacing:-.01em;margin:0 0 .25rem;font-size:1.5rem;font-weight:700}.auth-sub[data-astro-cid-td4dx74f]{color:var(--text-muted);margin:0 0 1.25rem;font-size:.9rem}.auth-form[data-astro-cid-td4dx74f]{flex-direction:column;gap:.75rem;display:flex}.auth-error[data-astro-cid-td4dx74f]{color:var(--danger);margin:0;font-size:.85rem}.auth-foot[data-astro-cid-td4dx74f]{color:var(--text-muted);text-align:center;margin:1.25rem 0 0;font-size:.85rem}.auth-foot[data-astro-cid-td4dx74f] a[data-astro-cid-td4dx74f]{color:var(--primary);font-weight:600;text-decoration:none}.auth-foot[data-astro-cid-td4dx74f] a[data-astro-cid-td4dx74f]:hover{text-decoration:underline}
+</style></head><body><div id="toast-root" class="toast-root" role="region" aria-live="polite" aria-label="Notifications" data-astro-cid-tqaiyvz2></div><script type="module">window.showToast=e=>{let t=document.getElementById(`toast-root`);if(!t)return;let n=document.createElement(`div`);n.className=`toast toast-${e.type??`info`}`,n.textContent=e.message,t.appendChild(n);let r=e.duration??3500;setTimeout(()=>{n.style.transition=`opacity 0.3s, transform 0.3s`,n.style.opacity=`0`,n.style.transform=`translateY(-120%)`,setTimeout(()=>n.remove(),320)},r)};</script><main><section class="auth-wrap" data-astro-cid-td4dx74f><div class="auth-card-wrap" data-astro-cid-td4dx74f><a href="/" class="brand-link" aria-label="AIRouter home" data-astro-cid-td4dx74f><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-td4dx74f><rect width="32" height="32" rx="8" fill="var(--primary)" data-astro-cid-td4dx74f></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-td4dx74f></path><circle cx="16" cy="9" r="1.8" fill="var(--accent)" data-astro-cid-td4dx74f></circle></svg><span data-astro-cid-td4dx74f>AIRouter</span></a><div data-astro-cid-mx574jlw="true" class="card highlight padded auth-card"><h1 class="auth-title" data-astro-cid-td4dx74f>Create your account</h1><p class="auth-sub" data-astro-cid-td4dx74f>One API key. Every major LLM. Free tier available.</p><form id="signup-form" class="auth-form" autocomplete="on" data-astro-cid-td4dx74f><div class="field" data-astro-cid-fjkzq7wa><label for="name" class="field-label" data-astro-cid-fjkzq7wa>Name (optional)</label><input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" class="field-input" data-astro-cid-fjkzq7wa></div><div class="field" data-astro-cid-fjkzq7wa><label for="email" class="field-label" data-astro-cid-fjkzq7wa>Email<span class="field-required" aria-hidden="true" data-astro-cid-fjkzq7wa>*</span></label><input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" class="field-input" data-astro-cid-fjkzq7wa></div><div class="field" data-astro-cid-fjkzq7wa><label for="password" class="field-label" data-astro-cid-fjkzq7wa>Password<span class="field-required" aria-hidden="true" data-astro-cid-fjkzq7wa>*</span></label><input id="password" name="password" type="password" placeholder="At least 8 characters" required autocomplete="new-password" class="field-input" data-astro-cid-fjkzq7wa></div><button id="signup-submit" type="submit" class="btn btn-primary btn-md block"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+            Create account
+          </button><!-- .btn styles moved to global.css for unscoped use across all pages --><p id="signup-error" class="auth-error" hidden data-astro-cid-td4dx74f></p></form><p class="auth-foot" data-astro-cid-td4dx74f>Already have an account? <a href="/auth/login" data-astro-cid-td4dx74f>Sign in</a></p></div></div></section></main></body></html><script type="module" src="/_astro/signup.astro_astro_type_script_index_0_lang.pH-M2NJK.js"></script><script>
+  // 2FA ACCESS GATE (BismiLLAH): verify the signed gate token before showing
+  // the signup form (static tier has no server middleware).
+  (function accessGate() {
+    // The ES-module bridge is DEFERRED — inline scripts run first. Poll for
+    // the bridge (max ~6s) before enforcing the gate.
+    var tries = 0;
+    (function waitBridge() {
+      if (!window.airApi || !window.airApi.enforceAccessGate) {
+        if (++tries > 120) return; // bridge never loaded — fail safe (page renders)
+        return setTimeout(waitBridge, 50);
+      }
+      window.airApi.enforceAccessGate().then(function (gated) {
+        if (gated) document.documentElement.setAttribute('data-gate-ok', '1');
+      }).catch(function () { /* network failure — leave the page as-is */ });
+    })();
+  })();
+  (function () {
+    var form = document.getElementById('signup-form');
+    var errEl = document.getElementById('signup-error');
+    var submitBtn = document.getElementById('signup-submit');
+    if (!form || !errEl || !submitBtn) return;
+
+    function setLoading(loading) {
+      if (loading) {
+        submitBtn.setAttribute('data-loading', 'true');
+        submitBtn.classList.add('loading');
+        submitBtn.disabled = true;
+      } else {
+        submitBtn.removeAttribute('data-loading');
+        submitBtn.classList.remove('loading');
+        submitBtn.disabled = false;
+      }
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errEl.hidden = true;
+      errEl.textContent = '';
+      var fd = new FormData(form);
+      var body = Object.fromEntries(fd.entries());
+      setLoading(true);
+      try {
+        // BismiLLAH (2026-09-13): SSR-TIER FIRST — same-origin signup sets the
+        // HttpOnly air_session cookie (the lightbase invoke path cannot set
+        // cookies on this origin, which bounced new users back to login).
+        // Static tier (404 / network failure) falls back to the invoke path.
+        var r;
+        try {
+          var sres = await fetch('/api/auth/signup', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body),
+          });
+          if (!sres.ok) { // PAIR-TIER: static host answers 404/405 for POST /api/* — invoke fallback (fleet strict-JSON)
+            // Static tier: no SSR auth route — use the invoke path.
+            r = await window.airApi.airAdmin('auth.signup', body);
+          } else if (sres.ok) {
+            r = { ok: true, status: sres.status, result: await sres.json().catch(function () { return null; }) };
+          } else {
+            var ej = await sres.json().catch(function () { return null; });
+            var emsg = (ej && ej.error && (ej.error.message || ej.error.code)) || 'Signup failed.';
+            r = { ok: false, status: sres.status, error: emsg };
+          }
+        } catch (eNet) {
+          r = await window.airApi.airAdmin('auth.signup', body);
+        }
+        if (!r.ok) {
+          errEl.textContent = r.error || 'Signup failed.';
+          errEl.hidden = false;
+          return;
+        }
+        var json = r.result || {};
+        // Keep the localStorage mirror in sync on BOTH tiers.
+        if (json && json.sessionToken) {
+          window.airApi.setSessionToken(json.sessionToken);
+        }
+        if (json && json.csrf) {
+          document.cookie = 'air_csrf=' + json.csrf + '; path=/; SameSite=Lax';
+          try { localStorage.setItem('air_csrf', json.csrf); } catch (e) {}
+        }
+        window.showToast?.({ type: 'success', message: 'Account created. Redirecting...' });
+        setTimeout(function () { location.href = '/app/dashboard'; }, 500);
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.hidden = false;
+      } finally {
+        setLoading(false);
+      }
+    });
+  })();
+</script>

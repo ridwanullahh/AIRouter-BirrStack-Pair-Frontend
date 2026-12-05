@@ -1,0 +1,482 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-7xoob3d3><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="theme-color" content="#05B34D"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"><meta name="generator" content="Astro v7.4.7"><title>Combos</title><meta name="description" content="AIRouter — enterprise multi-provider AI routing console. Combos, providers, keys, and realtime usage."><script>
+(function () {
+  try {
+    var stored = localStorage.getItem('airouter-theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = stored || (prefersDark ? 'dark' : 'light');
+    var root = document.documentElement;
+    root.classList.remove('light', 'dark');
+    root.classList.add(theme);
+    root.dataset.theme = theme;
+    root.style.colorScheme = theme;
+  } catch (e) {
+    document.documentElement.classList.add('light');
+  }
+})();
+</script><script>window.__AIR_RUNTIME__ = {"LB_BASE":"https://birrstack-server-fleet.onrender.com/airouter","LB_PROJECT":"airouter-beta"};</script><script type="module" src="/_astro/AppLayout.astro_astro_type_script_index_0_lang.Dx-5YGC_.js"></script><link rel="stylesheet" href="/_astro/Toast.n4wNSFYC.css"><style>.modal[data-astro-cid-h4oosuq2]{z-index:1000;background:0 0;border:none;justify-content:center;align-items:flex-end;width:100vw;max-width:100vw;height:100vh;max-height:100vh;margin:0;padding:0;display:none;position:fixed;inset:0}.modal[data-astro-cid-h4oosuq2][open]{display:flex}.modal[data-astro-cid-h4oosuq2]::backdrop{backdrop-filter:blur(2px);background:#181f258c}@media (width>=768px){.modal[data-astro-cid-h4oosuq2]{align-items:center;padding:1rem}}.modal-panel[data-astro-cid-h4oosuq2]{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-modal) var(--radius-modal) 0 0;width:100%;max-width:32rem;max-height:92vh;box-shadow:var(--shadow-elevated);animation:slide-up var(--motion-base);overflow-y:auto}@media (width>=768px){.modal-panel[data-astro-cid-h4oosuq2]{border-radius:var(--radius-modal);animation:pop-in var(--motion-base)}}.modal-sm[data-astro-cid-h4oosuq2] .modal-panel[data-astro-cid-h4oosuq2]{max-width:24rem}.modal-lg[data-astro-cid-h4oosuq2] .modal-panel[data-astro-cid-h4oosuq2]{max-width:48rem}.modal-full[data-astro-cid-h4oosuq2] .modal-panel[data-astro-cid-h4oosuq2]{border-radius:0;max-width:100%;max-height:100vh}@media (width>=768px){.modal-full[data-astro-cid-h4oosuq2] .modal-panel[data-astro-cid-h4oosuq2]{border-radius:var(--radius-modal)}}.modal-header[data-astro-cid-h4oosuq2]{border-bottom:1px solid var(--border);justify-content:space-between;align-items:center;padding:1.1rem 1.25rem .85rem;display:flex}.modal-title[data-astro-cid-h4oosuq2]{margin:0;font-size:1.05rem;font-weight:700}.modal-close[data-astro-cid-h4oosuq2]{color:var(--text-muted);cursor:pointer;background:0 0;border:none;border-radius:.5rem;justify-content:center;align-items:center;padding:.25rem;display:inline-flex}.modal-close[data-astro-cid-h4oosuq2]:hover{background:var(--surface-muted);color:var(--text)}.modal-body[data-astro-cid-h4oosuq2]{padding:1.25rem}@keyframes slide-up{0%{opacity:0;transform:translateY(100%)}to{opacity:1;transform:translateY(0)}}@keyframes pop-in{0%{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}
+.cb-meta{color:var(--text-subtle);font-family:var(--font-mono);margin:0 0 .8rem;font-size:.72rem}.cb-list{flex-direction:column;gap:.8rem;display:flex}.cb-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);transition:border-color var(--motion-base), box-shadow var(--motion-base);padding:1rem 1.1rem}.cb-card:hover{border-color:var(--border-strong);box-shadow:var(--shadow-elevated)}.cb-top{flex-wrap:wrap;align-items:flex-start;gap:.75rem;display:flex}.cb-glyph{background:var(--primary-soft);width:38px;height:38px;color:var(--primary-hover);border-radius:.65rem;flex-shrink:0;justify-content:center;align-items:center;display:inline-flex}.dark .cb-glyph{color:var(--primary)}.cb-titles{flex:220px;min-width:0}.cb-name{font-family:var(--font-display);letter-spacing:-.01em;flex-wrap:wrap;align-items:center;gap:.45rem;margin:0;font-size:1.02rem;font-weight:700;display:flex}.cb-desc{color:var(--text-muted);margin:.2rem 0 0;font-size:.82rem}.cb-actions{flex-wrap:wrap;align-items:center;gap:.35rem;margin-left:auto;display:inline-flex}.cb-chain-wrap{background:var(--surface-muted);border:1px dashed var(--border);scrollbar-width:thin;border-radius:.65rem;margin-top:.7rem;padding:.65rem .7rem;overflow-x:auto}.cb-foot{font-family:var(--font-mono);color:var(--text-subtle);flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.6rem;font-size:.68rem;display:flex}.cb-form{flex-direction:column;gap:.95rem;display:flex}.cb-field{flex-direction:column;gap:.3rem;min-width:0;display:flex}.cb-req{color:var(--danger)}.cb-grid{grid-template-columns:1fr;gap:.85rem;display:grid}@media (width>=640px){.cb-grid{grid-template-columns:1fr 1fr}}.cb-steps-section{border:1px solid var(--border);background:var(--surface-muted);border-radius:.75rem;padding:.85rem}.cb-steps-head{justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.6rem;display:flex}.cb-steps-title{font-family:var(--font-display);margin:0;font-size:.95rem;font-weight:700}.cb-steps{flex-direction:column;gap:.5rem;display:flex}.cb-step{background:var(--surface);border:1px solid var(--border);border-radius:.65rem;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.55rem .6rem;display:flex}.cb-step-n{background:var(--primary);color:#fff;width:22px;height:22px;font-family:var(--font-mono);border-radius:999px;flex-shrink:0;justify-content:center;align-items:center;font-size:.68rem;font-weight:700;display:inline-flex}.cb-step-controls{flex-shrink:0;gap:.25rem;display:inline-flex}.cb-test{flex-direction:column;gap:.8rem;display:flex}.cb-test-meta{font-family:var(--font-mono);color:var(--text-muted);margin:0;font-size:.76rem}.cb-test-latency{color:var(--text-subtle);font-size:.76rem}.cb-test-output{background:var(--surface-muted);border:1px solid var(--border);min-height:120px;max-height:320px;font-family:var(--font-mono);white-space:pre-wrap;word-break:break-word;color:var(--text);border-radius:.65rem;padding:.8rem .9rem;font-size:.82rem;line-height:1.55;overflow-y:auto}.cb-test-output.error{color:var(--danger);border-color:var(--danger)}.cb-test-output:empty:before{content:"The streamed answer lands here — real engine, real failover, real usage.";color:var(--text-subtle);font-family:var(--font-sans);font-size:.84rem}
+.empty-state[data-astro-cid-taigfhm5]{text-align:center;flex-direction:column;align-items:center;gap:.6rem;padding:2.5rem 1.25rem;display:flex}.empty-icon[data-astro-cid-taigfhm5]{background:var(--surface-muted);width:56px;height:56px;color:var(--text-subtle);border-radius:999px;justify-content:center;align-items:center;margin-bottom:.25rem;display:inline-flex}.empty-title[data-astro-cid-taigfhm5]{color:var(--text);margin:0;font-size:1rem;font-weight:700}.empty-desc[data-astro-cid-taigfhm5]{color:var(--text-muted);max-width:28rem;margin:0;font-size:.88rem}.empty-action[data-astro-cid-taigfhm5]{color:var(--primary);margin-top:.5rem;font-size:.9rem;font-weight:600;text-decoration:none}.empty-action[data-astro-cid-taigfhm5]:hover{text-decoration:underline}
+</style><link rel="stylesheet" href="/_astro/AppLayout.-KOMrawY.css"></head><body data-astro-cid-7xoob3d3><div id="toast-root" class="toast-root" role="region" aria-live="polite" aria-label="Notifications" data-astro-cid-tqaiyvz2></div><script type="module">window.showToast=e=>{let t=document.getElementById(`toast-root`);if(!t)return;let n=document.createElement(`div`);n.className=`toast toast-${e.type??`info`}`,n.textContent=e.message,t.appendChild(n);let r=e.duration??3500;setTimeout(()=>{n.style.transition=`opacity 0.3s, transform 0.3s`,n.style.opacity=`0`,n.style.transform=`translateY(-120%)`,setTimeout(()=>n.remove(),320)},r)};</script><header class="topbar" data-app-header data-astro-cid-isef26zo><div class="topbar-inner" data-astro-cid-isef26zo><div class="topbar-left" data-astro-cid-isef26zo><button type="button" class="hamburger" data-sidebar-toggle aria-label="Open menu" aria-controls="app-sidebar" aria-expanded="false" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a href="/" class="topbar-glyph" aria-label="AIRouter home" data-astro-cid-isef26zo><svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-isef26zo><rect width="32" height="32" rx="9" fill="var(--primary)" data-astro-cid-isef26zo></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-isef26zo></path><circle cx="16" cy="9" r="1.8" fill="var(--accent)" data-astro-cid-isef26zo></circle></svg></a><nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-isef26zo><span class="crumb-root mono" data-astro-cid-isef26zo>AIROUTER</span><span class="crumb-sep" data-astro-cid-isef26zo>/</span><span class="crumb-page" data-astro-cid-isef26zo>Combos</span></nav></div><div class="topbar-actions" data-astro-cid-isef26zo><span class="live-chip" title="Realtime API — no baking, no snapshots" data-astro-cid-isef26zo><span class="led led-live" data-astro-cid-isef26zo></span><span class="live-chip-text" data-astro-cid-isef26zo>LIVE API</span></span><style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();</script><script>(function(){function e(t){"@babel/helpers - typeof";return e=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},e(t)}function t(t,n){if(e(t)!=`object`||!t)return t;var r=t[Symbol.toPrimitive];if(r!==void 0){var i=r.call(t,n||`default`);if(e(i)!=`object`)return i;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(n===`string`?String:Number)(t)}function n(n){var r=t(n,`string`);return e(r)==`symbol`?r:r+``}function r(e,t,r){return(t=n(t))in e?Object.defineProperty(e,t,{value:r,enumerable:!0,configurable:!0,writable:!0}):e[t]=r,e}let i=/* @__PURE__ */ new Set([`__proto__`,`constructor`,`prototype`]);{let e={0:e=>a(e),1:e=>n(e),2:e=>new RegExp(e),3:e=>new Date(e),4:e=>new Map(n(e)),5:e=>new Set(n(e)),6:e=>BigInt(e),7:e=>new URL(e),8:e=>new Uint8Array(e),9:e=>new Uint16Array(e),10:e=>new Uint32Array(e),11:e=>1/0*e},t=t=>{let[n,r]=t;return n in e?e[n](r):void 0},n=e=>e.map(t),a=e=>typeof e!=`object`||!e?e:Object.fromEntries(Object.entries(e).map(([e,n])=>[e,t(n)]));class o extends HTMLElement{constructor(...e){super(...e),r(this,`Component`,void 0),r(this,`hydrator`,void 0),r(this,`hydrate`,async()=>{var e;if(!this.hydrator||!this.isConnected)return;let t=(e=this.parentElement)==null?void 0:e.closest(`astro-island[ssr]`);if(t){t.addEventListener(`astro:hydrate`,this.hydrate,{once:!0});return}let n=this.querySelectorAll(`astro-slot`),r={},i=this.querySelectorAll(`template[data-astro-template]`);for(let e of i){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`data-astro-template`)||`default`]=e.innerHTML,e.remove())}for(let e of n){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`name`)||`default`]=e.innerHTML)}let o;try{o=this.hasAttribute(`props`)?a(JSON.parse(this.getAttribute(`props`))):{}}catch(e){let t=this.getAttribute(`component-url`)||`<unknown>`,n=this.getAttribute(`component-export`);throw n&&(t+=` (export ${n})`),console.error(`[hydrate] Error parsing props for component ${t}`,this.getAttribute(`props`),e),e}await this.hydrator(this)(this.Component,o,r,{client:this.getAttribute(`client`)}),this.removeAttribute(`ssr`),this.dispatchEvent(new CustomEvent(`astro:hydrate`))}),r(this,`unmount`,()=>{this.isConnected||this.dispatchEvent(new CustomEvent(`astro:unmount`))})}disconnectedCallback(){document.removeEventListener(`astro:after-swap`,this.unmount),document.addEventListener(`astro:after-swap`,this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute(`await-children`)||document.readyState===`interactive`||document.readyState===`complete`)this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener(`DOMContentLoaded`,e),t.disconnect(),this.childrenConnectedCallback()},t=new MutationObserver(()=>{var t;((t=this.lastChild)==null?void 0:t.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue===`astro:end`&&(this.lastChild.remove(),e())});t.observe(this,{childList:!0}),document.addEventListener(`DOMContentLoaded`,e)}}async childrenConnectedCallback(){let e=this.getAttribute(`before-hydration-url`);e&&await import(e),this.start()}getRetryImportUrl(e){let t=new URL(e,document.baseURI);return t.searchParams.set(`astro-retry`,Date.now().toString()),t.toString()}async importWithRetry(e){try{return await import(e)}catch(t){return await new Promise(e=>setTimeout(e,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let t=this.getAttribute(`component-url`),n=new CustomEvent(`astro:hydration-error`,{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:t}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${t}`,e)}async start(){let e=JSON.parse(this.getAttribute(`opts`)),t=this.getAttribute(`client`);if(Astro[t]===void 0)window.addEventListener(`astro:${t}`,()=>this.start(),{once:!0});else try{await Astro[t](async()=>{let e=this.getAttribute(`renderer-url`);try{let[t,{default:n}]=await Promise.all([this.importWithRetry(this.getAttribute(`component-url`)),e?this.importWithRetry(e):Promise.resolve({default:()=>()=>{}})]),r=this.getAttribute(`component-export`)||`default`;if(r.includes(`.`)){this.Component=t;for(let e of r.split(`.`)){if(i.has(e)||!this.Component||typeof this.Component!=`object`&&typeof this.Component!=`function`||!Object.hasOwn(this.Component,e))throw Error(`Invalid component export path: ${r}`);this.Component=this.Component[e]}}else{if(i.has(r))throw Error(`Invalid component export path: ${r}`);this.Component=t[r]}return this.hydrator=n,this.hydrate}catch(e){return this.handleHydrationError(e),()=>{}}},e,this)}catch(e){this.handleHydrationError(e)}}attributeChangedCallback(){this.hydrate()}}r(o,`observedAttributes`,[`props`]),customElements.get(`astro-island`)||customElements.define(`astro-island`,o)}})();</script><astro-island uid="Z1cPzsp" prefix="s0" component-url="/_astro/ThemeToggle.BLLSU2C6.js" component-export="default" renderer-url="/_astro/client.CxjRgurL.js" props="{&quot;data-astro-cid-isef26zo&quot;:[0,true]}" ssr client="load" opts="{&quot;name&quot;:&quot;ThemeToggle&quot;,&quot;value&quot;:true}" await-children><button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Dark mode" data-astro-cid-isef26zo="true" data-v-e5350ff8><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-v-e5350ff8><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z" data-v-e5350ff8></path></svg></button><!--astro:end--></astro-island><div class="avatar-menu" data-astro-cid-isef26zo><button type="button" class="avatar-btn" data-avatar-toggle aria-label="Account menu" data-astro-cid-isef26zo><span class="avatar-circle" data-astro-cid-isef26zo>A</span></button><div class="avatar-dropdown" data-avatar-dropdown hidden data-astro-cid-isef26zo><a href="/app/profile" class="avatar-item" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span data-astro-cid-isef26zo>Profile</span></a><a href="/app/settings" class="avatar-item" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span data-astro-cid-isef26zo>Settings</span></a><a href="/auth/logout" class="avatar-item" data-astro-cid-isef26zo><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg><span data-astro-cid-isef26zo>Sign out</span></a></div></div></div></div></header><script type="module">document.addEventListener(`click`,e=>{let t=e.target,n=t.closest(`[data-avatar-toggle]`),r=document.querySelector(`[data-avatar-dropdown]`);r&&(n?(e.stopPropagation(),r.hasAttribute(`hidden`)?r.removeAttribute(`hidden`):r.setAttribute(`hidden`,``)):r.contains(t)||r.setAttribute(`hidden`,``))}),document.addEventListener(`click`,e=>{let t=e.target.closest(`[data-sidebar-toggle]`);if(!t)return;e.preventDefault();let n=window.airouterSidebar;if(n&&typeof n.toggle==`function`){n.toggle();let e=n.isOpen?n.isOpen():!1;t.setAttribute(`aria-expanded`,e?`true`:`false`)}});</script><div class="app-body app-body-shell" data-astro-cid-7xoob3d3><aside class="rail" id="app-sidebar" aria-label="Primary" data-sidebar data-astro-cid-cadiappb><div class="rail-brand" data-astro-cid-cadiappb><a href="/app/dashboard" class="rail-brand-link" aria-label="AIRouter console" data-astro-cid-cadiappb><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-cadiappb><rect width="32" height="32" rx="9" fill="var(--color-brand-primary)" data-astro-cid-cadiappb></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-cadiappb></path><circle cx="16" cy="9" r="1.8" fill="var(--color-brand-accent)" data-astro-cid-cadiappb></circle></svg><span class="rail-brand-text" data-astro-cid-cadiappb><span class="rail-brand-name" data-astro-cid-cadiappb>AIRouter</span><span class="rail-brand-tag" data-astro-cid-cadiappb>Routing Console</span></span></a><button type="button" class="rail-close" data-sidebar-close aria-label="Close menu" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav class="rail-nav" data-astro-cid-cadiappb><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Overview</p><a href="/app/dashboard" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 12L12 3l9 9"/><path d="M5 10v10h14V10"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Dashboard</span></a><a href="/app/playground" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 11l2 2 4-4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Playground</span></a><a href="/app/usage" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Usage</span></a></div><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Routing</p><a href="/app/combos" class="rail-item active" aria-current="page" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Combos</span><span class="rail-count" data-rail-count="combos" hidden data-astro-cid-cadiappb>0</span></a><a href="/app/providers" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Providers</span><span class="rail-count" data-rail-count="providers" hidden data-astro-cid-cadiappb>0</span></a><a href="/app/routes" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M6 16V8a4 4 0 014-4h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Routes</span></a><a href="/app/ai-config" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>AI Config</span></a></div><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Access</p><a href="/app/api-keys" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="7" cy="15" r="3"/><path d="M10 12l9-9"/><path d="M16 6l3 3"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>API Keys</span><span class="rail-count" data-rail-count="keys" hidden data-astro-cid-cadiappb>0</span></a><a href="/app/webhooks" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Webhooks</span></a></div><div class="rail-section" data-astro-cid-cadiappb><p class="rail-kicker" data-astro-cid-cadiappb>Account</p><a href="/app/team" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Team</span></a><a href="/app/billing" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 14l4-4"/><path d="M3 18a9 9 0 1118 0"/><circle cx="12" cy="18" r="1"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Billing</span></a><a href="/app/audit-log" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Audit Log</span></a><a href="/app/settings" class="rail-item" data-astro-cid-cadiappb><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.01a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82v.01a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg><span class="rail-item-label" data-astro-cid-cadiappb>Settings</span></a></div></nav><div class="rail-foot" data-astro-cid-cadiappb><div class="rail-foot-card" data-astro-cid-cadiappb><span class="led led-live" id="rail-status-led" data-astro-cid-cadiappb></span><span class="rail-foot-text" id="rail-status-text" data-astro-cid-cadiappb>Fleet API</span><span class="rail-foot-ver mono" data-astro-cid-cadiappb>v3.8</span></div></div></aside><div class="rail-backdrop" data-sidebar-backdrop hidden data-astro-cid-cadiappb></div><script type="module">(function(){var e=document.getElementById(`app-sidebar`),t=document.querySelector(`[data-sidebar-backdrop]`);if(!e||!t)return;let n=e,r=t;function i(e){e?document.body.style.setProperty(`overflow`,`hidden`,`important`):document.body.style.removeProperty(`overflow`)}function a(){n.setAttribute(`data-sidebar-open`,``),r.removeAttribute(`hidden`),r.offsetWidth,r.setAttribute(`data-sidebar-backdrop-open`,``),i(!0);var e=document.querySelector(`[data-sidebar-toggle]`);e&&e.setAttribute(`aria-expanded`,`true`)}function o(){n.removeAttribute(`data-sidebar-open`),r.removeAttribute(`data-sidebar-backdrop-open`),setTimeout(function(){n.hasAttribute(`data-sidebar-open`)||r.setAttribute(`hidden`,``)},220),i(!1);var e=document.querySelector(`[data-sidebar-toggle]`);e&&e.setAttribute(`aria-expanded`,`false`)}function s(){n.hasAttribute(`data-sidebar-open`)?o():a()}function c(){return n.hasAttribute(`data-sidebar-open`)}window.airouterSidebar={open:a,close:o,toggle:s,isOpen:c},document.addEventListener(`click`,function(e){var t=e.target;(t.closest(`[data-sidebar-close]`)||t.closest(`[data-sidebar-backdrop]`))&&(e.preventDefault(),o())}),document.addEventListener(`keydown`,function(e){e.key===`Escape`&&c()&&o()});let l=null;if(window.addEventListener(`resize`,function(){l&&clearTimeout(l),l=setTimeout(function(){window.innerWidth>=1024&&c()&&o()},120)}),n.addEventListener(`click`,function(e){e.target.closest(`a.rail-item`)&&o()}),location.pathname.startsWith(`/app`)){let e=0,t=setInterval(async()=>{if(e++,e>40)clearInterval(t);else if(window.airApi){clearInterval(t);try{let e=window.airApi,t=function(e,t){let n=document.querySelector(`[data-rail-count="`+e+`"]`);n&&t>=0&&(n.textContent=String(t),n.hidden=!1)},n=window.__railCountCache;if(n){t(`providers`,n.providers),t(`combos`,n.combos),t(`keys`,n.keys);return}let r=await e.airAdmin(`providers.list`),i=await e.airAdmin(`combos.list`),a=await e.airAdmin(`keys.list`),o=(r&&r.ok&&r.result&&r.result.providers||[]).length,s=(i&&i.ok&&i.result&&(i.result.combos||i.result.items)||[]).length,c=(a&&a.ok&&a.result&&(a.result.keys||a.result.items)||[]).length;t(`providers`,o),t(`combos`,s),t(`keys`,c),window.__railCountCache={providers:o,combos:s,keys:c};let l=document.getElementById(`rail-status-led`),u=document.getElementById(`rail-status-text`);l&&u&&(r&&r.ok?u.textContent=`Fleet API online`:(l.className=`led led-red`,u.textContent=`Fleet unreachable`))}catch{}}},120)}})();</script><main class="app-main app-main-shell" data-astro-cid-7xoob3d3><section style="padding:1rem 0"><p class="kicker">Orchestration</p><div class="page-head"><div><h1 class="page-title">Combos</h1><p class="page-sub">Named chains of model legs — failover across providers, round-robin load sharing, and combo-on-combo composition. Callers just pass <code class="mono">model: "&lt;combo-alias&gt;"</code>.</p></div><button type="button" class="btn btn-primary" id="cb-new-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New combo</button></div><div class="mv-toolbar" style="margin-bottom:0.9rem"><div class="mv-search"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="cb-search" type="search" placeholder="Search by alias, description, or leg" autocomplete="off"></div><div class="mv-controls"><label class="mv-control"><span class="mv-control-label">Sort</span><select id="cb-sort" class="mv-select"><option value="name-asc">Alias (A to Z)</option><option value="legs">Most legs</option><option value="updated">Recently updated</option></select></label><label class="mv-control"><span class="mv-control-label">Strategy</span><select id="cb-filter" class="mv-select"><option value="all">All</option><option value="failover">Failover</option><option value="round-robin">Round-robin</option></select></label></div></div><div class="cb-meta" id="cb-meta" aria-live="polite"></div><div class="cb-list" id="cb-list"><div class="empty-state" data-astro-cid-taigfhm5><div class="empty-icon" data-astro-cid-taigfhm5><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3 class="empty-title" data-astro-cid-taigfhm5>Loading...</h3><p class="empty-desc" data-astro-cid-taigfhm5>Fetching your combos</p></div></div></section><dialog id="cb-editor-modal" class="modal modal-full" data-dismissible="true" aria-labelledby="cb-editor-modal-title" data-astro-cid-h4oosuq2><article class="modal-panel" data-astro-cid-h4oosuq2><header class="modal-header" data-astro-cid-h4oosuq2><h2 id="cb-editor-modal-title" class="modal-title" data-astro-cid-h4oosuq2>New combo</h2><button type="button" class="modal-close" data-modal-close aria-label="Close" data-astro-cid-h4oosuq2><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-h4oosuq2><path d="M6 6l12 12M18 6L6 18" data-astro-cid-h4oosuq2></path></svg></button></header><div class="modal-body" data-astro-cid-h4oosuq2><form id="cb-form" class="cb-form"><div class="cb-grid"><div class="cb-field"><label for="cb-name" class="field-label">Alias <span class="cb-req">*</span></label><input id="cb-name" name="name" type="text" required maxlength="40" placeholder="e.g., chat-fallback" class="field-input"><p class="field-hint">Callers pass this as the model id. Letters, digits, dashes.</p></div><div class="cb-field"><label for="cb-strategy" class="field-label">Orchestration <span class="cb-req">*</span></label><select id="cb-strategy" name="strategy" class="field-select" required><option value="failover">Failover chain</option><option value="round-robin">Round-robin rotation</option></select><p class="field-hint" id="cb-strategy-hint">Run leg 1; on any failure move to leg 2; onward. The honest backbone of multi-provider resilience.</p></div></div><div class="cb-field"><label for="cb-description" class="field-label">Description</label><textarea id="cb-description" name="description" rows="2" class="field-textarea" placeholder="What does this combo do? (stored verbatim)"></textarea></div><div class="cb-steps-section"><div class="cb-steps-head"><h3 class="cb-steps-title">Chain legs</h3><button type="button" class="btn btn-secondary btn-sm" id="cb-add-step"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add leg</button></div><div id="cb-steps" class="cb-steps"></div><p class="field-hint" id="cb-steps-empty">No legs yet. A combo needs at least one <code>provider:model</code> leg (or another combo alias for composition).</p></div><div class="modal-actions"><button type="button" class="btn btn-ghost" data-modal-close>Cancel</button><button type="submit" class="btn btn-primary" id="cb-submit">Create combo</button></div><p id="cb-error" class="field-error" hidden></p></form></div></article></dialog><script type="module">document.addEventListener(`click`,e=>{let t=e.target,n=t.closest(`[data-modal-close]`);if(n){let e=n.closest(`dialog.modal`);e&&e.close()}t===document.querySelector(`dialog.modal[open]`)&&t.getAttribute(`data-dismissible`)}),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&document.querySelectorAll(`dialog.modal[open]`).forEach(e=>{e.dataset.dismissible!==`false`&&e.close()})}),window.openModal=e=>document.getElementById(e)?.showModal(),window.closeModal=e=>document.getElementById(e)?.close();</script><dialog id="cb-test-modal" class="modal modal-lg" data-dismissible="true" aria-labelledby="cb-test-modal-title" data-astro-cid-h4oosuq2><article class="modal-panel" data-astro-cid-h4oosuq2><header class="modal-header" data-astro-cid-h4oosuq2><h2 id="cb-test-modal-title" class="modal-title" data-astro-cid-h4oosuq2>Test combo</h2><button type="button" class="modal-close" data-modal-close aria-label="Close" data-astro-cid-h4oosuq2><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-h4oosuq2><path d="M6 6l12 12M18 6L6 18" data-astro-cid-h4oosuq2></path></svg></button></header><div class="modal-body" data-astro-cid-h4oosuq2><div class="cb-test"><p class="cb-test-meta" id="cb-test-meta"></p><div class="cb-field"><label for="cb-test-apikey" class="field-label">API key (optional)</label><input id="cb-test-apikey" type="password" class="field-input" placeholder="air_sk_… (leave empty to use your session)" autocomplete="off"><p class="field-hint">Stored in your browser only. Create one in <a href="/app/api-keys">API Keys</a>.</p></div><div class="cb-field"><label for="cb-test-input" class="field-label">Test prompt</label><textarea id="cb-test-input" class="field-textarea" rows="3" placeholder="Reply with exactly: COMBO-OK"></textarea></div><div style="display:flex;gap:0.5rem;align-items:center"><button type="button" class="btn btn-primary" id="cb-test-send">Send</button><button type="button" class="btn btn-ghost" id="cb-test-stop" hidden>Stop</button><span class="cb-test-latency mono" id="cb-test-latency"></span></div><div class="cb-test-output" id="cb-test-output" aria-live="polite"></div></div></div></article></dialog></main></div><nav class="dock" aria-label="Primary" data-astro-cid-rsd2ja6b><div class="dock-inner" data-astro-cid-rsd2ja6b><a href="/app/dashboard" class="dock-tab active" aria-current="page" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M3 12L12 3l9 9"/><path d="M5 10v10h14V10"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Home</span></a><a href="/app/playground" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 11l2 2 4-4"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Play</span></a><a href="/app/combos" class="dock-tab active" aria-current="page" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Combos</span></a><a href="/app/providers" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Providers</span></a><a href="/app/api-keys" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="7" cy="15" r="3"/><path d="M10 12l9-9"/><path d="M16 6l3 3"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Keys</span></a><a href="/app/profile" class="dock-tab" data-astro-cid-rsd2ja6b><span class="dock-icon" data-astro-cid-rsd2ja6b><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></span><span class="dock-label" data-astro-cid-rsd2ja6b>Account</span></a></div></nav></body></html><script type="module" src="/_astro/combos.astro_astro_type_script_index_0_lang.pH-M2NJK.js"></script><script>
+  (function () {
+    var STRATEGY_HINTS = {
+      'failover': 'Run leg 1; on any failure move to leg 2; onward. The honest backbone of multi-provider resilience.',
+      'round-robin': 'Rotate the chain start on every request so legs share load, with failover preserved.'
+    };
+
+    var state = {
+      combos: [],
+      providers: [],
+      comboAliases: [],
+      steps: [],
+      editingId: null,
+      testAlias: null,
+      testAbort: null
+    };
+
+    function $(id) { return document.getElementById(id); }
+    function val(id) { var el = document.getElementById(id); return el && typeof el.value === 'string' ? el.value : ''; }
+    function escapeHtml(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    function showToast(type, msg) {
+      if (window.showToast) window.showToast({ type: type, message: msg });
+    }
+    function fmtTime(ts) {
+      if (!ts) return '';
+      try { var d = new Date(ts); if (isNaN(d.getTime())) return ''; return d.toLocaleString(); } catch (e) { return ''; }
+    }
+
+    function chainRowHtml(chain) {
+      var steps = '';
+      for (var i = 0; i < chain.length; i++) {
+        steps += '<span class="chain-step"><span class="n">' + (i + 1) + '</span>' + escapeHtml(String(chain[i]).slice(0, 52)) + '</span>';
+        if (i < chain.length - 1) steps += '<span class="chain-arrow"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>';
+      }
+      return steps;
+    }
+
+    function applyFilters() {
+      var search = ($('cb-search').value || '').toLowerCase().trim();
+      var sort = $('cb-sort').value;
+      var filter = $('cb-filter').value;
+      var list = state.combos.filter(function (c) {
+        if (filter !== 'all' && (c.strategy || 'failover') !== filter) return false;
+        if (search) {
+          var hay = (c.alias + ' ' + (c.description || '') + ' ' + (c.chain || []).join(' ')).toLowerCase();
+          if (hay.indexOf(search) === -1) return false;
+        }
+        return true;
+      });
+      list.sort(function (a, b) {
+        if (sort === 'legs') return (b.chain || []).length - (a.chain || []).length;
+        if (sort === 'updated') return String(b.updatedAt || '').localeCompare(String(a.updatedAt || ''));
+        return String(a.alias).localeCompare(String(b.alias), undefined, { sensitivity: 'base' });
+      });
+      render(list);
+    }
+
+    function render(list) {
+      var box = $('cb-list');
+      if (!box) return;
+      var meta = $('cb-meta');
+      if (meta) meta.textContent = state.combos.length + ' combos registered on the engine — every leg is a real provider:model reference.';
+      if (!state.combos.length) {
+        box.innerHTML = '<div class="empty-shell">No combos yet. Create the first chain — e.g. a failover from your primary provider to a backup.</div>';
+        return;
+      }
+      if (!list.length) {
+        box.innerHTML = '<div class="empty-shell">No combos match your filters.</div>';
+        return;
+      }
+      var html = '';
+      for (var i = 0; i < list.length; i++) {
+        var c = list[i];
+        var chain = c.chain || [];
+        html += '<div class="cb-card">';
+        html += '<div class="cb-top">';
+        html += '<span class="cb-glyph"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>';
+        html += '<div class="cb-titles">';
+        html += '<h3 class="cb-name mono">' + escapeHtml(c.alias) + ' <span class="status-pill ' + ((c.strategy || 'failover') === 'round-robin' ? 'warn' : 'ok') + '" style="text-transform:none">' + escapeHtml(c.strategy || 'failover') + '</span></h3>';
+        if (c.description) html += '<p class="cb-desc">' + escapeHtml(c.description) + '</p>';
+        html += '</div>';
+        html += '<div class="cb-actions">';
+        html += '<button type="button" class="btn btn-secondary btn-sm cb-test-btn" data-alias="' + escapeHtml(c.alias) + '">Test</button>';
+        html += '<button type="button" class="btn btn-ghost btn-sm cb-edit-btn" data-id="' + escapeHtml(c.id) + '">Edit</button>';
+        html += '<button type="button" class="icon-btn cb-dup-btn" data-id="' + escapeHtml(c.id) + '" title="Duplicate" aria-label="Duplicate combo"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg></button>';
+        html += '<button type="button" class="icon-btn cb-export-btn" data-id="' + escapeHtml(c.id) + '" title="Export JSON" aria-label="Export combo JSON"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg></button>';
+        html += '<button type="button" class="icon-btn danger cb-del-btn" data-id="' + escapeHtml(c.id) + '" title="Delete" aria-label="Delete combo"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6"/></svg></button>';
+        html += '</div>';
+        html += '</div>';
+        html += '<div class="cb-chain-wrap"><div class="chain-row">' + chainRowHtml(chain) + '</div></div>';
+        html += '<div class="cb-foot"><span>' + chain.length + ' leg' + (chain.length === 1 ? '' : 's') + '</span>' + (c.updatedAt ? '<span>updated ' + escapeHtml(fmtTime(c.updatedAt)) + '</span>' : '') + '</div>';
+        html += '</div>';
+      }
+      box.innerHTML = html;
+      wireCards();
+    }
+
+    function wireCards() {
+      document.querySelectorAll('.cb-test-btn').forEach(function (b) {
+        b.addEventListener('click', function () { openTest(b.getAttribute('data-alias')); });
+      });
+      document.querySelectorAll('.cb-edit-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-id');
+          var c = state.combos.find(function (x) { return x.id === id; });
+          if (c) openEditor(c);
+        });
+      });
+      document.querySelectorAll('.cb-dup-btn').forEach(function (b) {
+        b.addEventListener('click', async function () {
+          var id = b.getAttribute('data-id');
+          var c = state.combos.find(function (x) { return x.id === id; });
+          if (!c) return;
+          var alias = (c.alias + '-copy').slice(0, 40);
+          try {
+            var r = await window.airApi.airAdmin('combos.create', {
+              alias: alias, chain: c.chain, strategy: c.strategy || 'failover',
+              description: (c.description ? c.description + ' ' : '') + '(duplicated)'
+            });
+            if (r.ok) { showToast('success', 'Duplicated as "' + alias + '".'); loadCombos(); }
+            else showToast('error', r.error || 'Failed to duplicate.');
+          } catch (e) { showToast('error', e.message || 'Network error'); }
+        });
+      });
+      document.querySelectorAll('.cb-export-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var id = b.getAttribute('data-id');
+          var c = state.combos.find(function (x) { return x.id === id; });
+          if (!c) return;
+          var blob = new Blob([JSON.stringify({ alias: c.alias, chain: c.chain, strategy: c.strategy || 'failover', description: c.description || '' }, null, 2)], { type: 'application/json' });
+          var a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = 'combo-' + c.alias + '.json';
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 300);
+        });
+      });
+      document.querySelectorAll('.cb-del-btn').forEach(function (b) {
+        b.addEventListener('click', async function () {
+          var id = b.getAttribute('data-id');
+          var c = state.combos.find(function (x) { return x.id === id; });
+          if (!c) return;
+          if (!confirm('Delete combo "' + c.alias + '"? Callers passing model="' + c.alias + '" will stop resolving.')) return;
+          b.disabled = true;
+          try {
+            var r = await window.airApi.airAdmin('combos.delete', { id: id });
+            if (r.ok) { showToast('success', 'Combo deleted.'); loadCombos(); }
+            else showToast('error', r.error || 'Failed to delete.');
+          } catch (e) { showToast('error', e.message || 'Network error'); }
+          finally { b.disabled = false; }
+        });
+      });
+    }
+
+    // ── editor (create + edit share the same builder) ──
+    function newStep() {
+      return { kind: 'provider', providerId: '', model: '', ref: '' };
+    }
+
+    function openEditor(combo) {
+      state.editingId = combo ? combo.id : null;
+      state.steps = combo
+        ? (combo.chain || []).map(function (ref) {
+            var r = String(ref);
+            var idx = r.indexOf(':');
+            if (idx > 0 && !isComboAlias(r)) {
+              var provName = r.slice(0, idx);
+              var prov = state.providers.find(function (p) { return String(p.name).toLowerCase() === provName.toLowerCase(); });
+              return { kind: 'provider', providerId: prov ? prov.id : '', model: r.slice(idx + 1), ref: r };
+            }
+            return { kind: 'ref', providerId: '', model: '', ref: r };
+          })
+        : [newStep()];
+      $('cb-name').value = combo ? combo.alias : '';
+      $('cb-strategy').value = combo ? (combo.strategy || 'failover') : 'failover';
+      $('cb-strategy-hint').textContent = STRATEGY_HINTS[$('cb-strategy').value] || '';
+      $('cb-description').value = combo ? (combo.description || '') : '';
+      $('cb-error').hidden = true;
+      var title = document.querySelector('#cb-editor-modal .modal-title');
+      if (title) title.textContent = combo ? 'Edit combo — ' + combo.alias : 'New combo';
+      var submit = $('cb-submit');
+      if (submit) submit.textContent = combo ? 'Save combo' : 'Create combo';
+      renderSteps();
+      window.openModal && window.openModal('cb-editor-modal');
+    }
+
+    function isComboAlias(ref) {
+      return state.comboAliases.indexOf(String(ref)) !== -1;
+    }
+
+    function providerById(id) {
+      for (var i = 0; i < state.providers.length; i++) if (String(state.providers[i].id) === String(id)) return state.providers[i];
+      return null;
+    }
+
+    function renderSteps() {
+      var box = $('cb-steps');
+      if (!box) return;
+      $('cb-steps-empty').hidden = state.steps.length > 0;
+      var html = '';
+      for (var i = 0; i < state.steps.length; i++) {
+        var s = state.steps[i];
+        html += '<div class="cb-step" data-idx="' + i + '">';
+        html += '<span class="cb-step-n">' + (i + 1) + '</span>';
+        // kind select
+        html += '<select class="field-select cb-step-kind" data-idx="' + i + '" style="max-width:150px">';
+        html += '<option value="provider"' + (s.kind === 'provider' ? ' selected' : '') + '>Provider model</option>';
+        html += '<option value="ref"' + (s.kind === 'ref' ? ' selected' : '') + '>Ref / alias</option>';
+        html += '</select>';
+        if (s.kind === 'provider') {
+          html += '<select class="field-select cb-step-provider" data-idx="' + i + '" style="max-width:190px">';
+          html += '<option value="">Pick provider…</option>';
+          for (var p = 0; p < state.providers.length; p++) {
+            var pr = state.providers[p];
+            html += '<option value="' + escapeHtml(pr.id) + '"' + (String(s.providerId) === String(pr.id) ? ' selected' : '') + '>' + escapeHtml(pr.name) + '</option>';
+          }
+          html += '</select>';
+          var prov = providerById(s.providerId);
+          var models = prov && Array.isArray(prov.models) ? prov.models : [];
+          html += '<select class="field-select cb-step-model" data-idx="' + i + '" style="max-width:220px"' + (models.length ? '' : ' disabled') + '>';
+          html += '<option value="">' + (models.length ? 'Pick model…' : 'No models') + '</option>';
+          for (var m = 0; m < models.length; m++) {
+            var mm = typeof models[m] === 'string' ? models[m] : (models[m].id || '');
+            html += '<option value="' + escapeHtml(mm) + '"' + (s.model === mm ? ' selected' : '') + '>' + escapeHtml(mm) + '</option>';
+          }
+          html += '</select>';
+        } else {
+          html += '<input type="text" class="field-input cb-step-ref" data-idx="' + i + '" value="' + escapeHtml(s.ref || '') + '" placeholder="provider:model or combo alias" style="max-width:280px" />';
+        }
+        html += '<span class="cb-step-controls" style="margin-left:auto">';
+        html += '<button type="button" class="icon-btn cb-step-up" data-idx="' + i + '" title="Move up" aria-label="Move leg up"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6l6-6 6 6"/></svg></button>';
+        html += '<button type="button" class="icon-btn cb-step-down" data-idx="' + i + '" title="Move down" aria-label="Move leg down"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m-6-6l6 6 6-6"/></svg></button>';
+        html += '<button type="button" class="icon-btn danger cb-step-rm" data-idx="' + i + '" title="Remove leg" aria-label="Remove leg"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6"/></svg></button>';
+        html += '</span>';
+        html += '</div>';
+      }
+      box.innerHTML = html;
+
+      box.querySelectorAll('.cb-step-kind').forEach(function (el) {
+        el.addEventListener('change', function () {
+          state.steps[Number(el.getAttribute('data-idx'))].kind = el.value;
+          renderSteps();
+        });
+      });
+      box.querySelectorAll('.cb-step-provider').forEach(function (el) {
+        el.addEventListener('change', function () {
+          var idx = Number(el.getAttribute('data-idx'));
+          state.steps[idx].providerId = el.value;
+          state.steps[idx].model = '';
+          renderSteps();
+        });
+      });
+      box.querySelectorAll('.cb-step-model').forEach(function (el) {
+        el.addEventListener('change', function () {
+          state.steps[Number(el.getAttribute('data-idx'))].model = el.value;
+        });
+      });
+      box.querySelectorAll('.cb-step-ref').forEach(function (el) {
+        el.addEventListener('input', function () {
+          state.steps[Number(el.getAttribute('data-idx'))].ref = el.value;
+        });
+      });
+      box.querySelectorAll('.cb-step-up').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var i = Number(el.getAttribute('data-idx'));
+          if (i <= 0) return;
+          var t = state.steps[i - 1]; state.steps[i - 1] = state.steps[i]; state.steps[i] = t;
+          renderSteps();
+        });
+      });
+      box.querySelectorAll('.cb-step-down').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var i = Number(el.getAttribute('data-idx'));
+          if (i >= state.steps.length - 1) return;
+          var t = state.steps[i + 1]; state.steps[i + 1] = state.steps[i]; state.steps[i] = t;
+          renderSteps();
+        });
+      });
+      box.querySelectorAll('.cb-step-rm').forEach(function (el) {
+        el.addEventListener('click', function () {
+          state.steps.splice(Number(el.getAttribute('data-idx')), 1);
+          renderSteps();
+        });
+      });
+    }
+
+    function buildChain() {
+      var out = [];
+      for (var i = 0; i < state.steps.length; i++) {
+        var s = state.steps[i];
+        if (s.kind === 'provider') {
+          var prov = providerById(s.providerId);
+          if (prov && s.model) out.push(prov.name + ':' + s.model);
+        } else if (s.kind === 'ref' && String(s.ref || '').trim()) {
+          out.push(String(s.ref).trim().slice(0, 80));
+        }
+      }
+      return out;
+    }
+
+    async function submitForm(e) {
+      e.preventDefault();
+      var err = $('cb-error');
+      err.hidden = true;
+      err.textContent = '';
+      var alias = String(val('cb-name') || '').trim();
+      var strategy = String(val('cb-strategy') || 'failover');
+      var description = String(val('cb-description') || '').trim();
+      if (!alias) { err.textContent = 'Alias is required.'; err.hidden = false; return; }
+      var chain = buildChain();
+      if (!chain.length) { err.textContent = 'Add at least one complete leg (provider + model, or a valid ref).'; err.hidden = false; return; }
+      var submit = $('cb-submit');
+      if (submit) { submit.disabled = true; submit.textContent = state.editingId ? 'Saving…' : 'Creating…'; }
+      try {
+        var body = { alias: alias, chain: chain, strategy: strategy, description: description };
+        var r;
+        if (state.editingId) r = await window.airApi.airAdmin('combos.update', Object.assign({ id: state.editingId }, body));
+        else r = await window.airApi.airAdmin('combos.create', body);
+        if (r && r.ok) {
+          window.closeModal && window.closeModal('cb-editor-modal');
+          showToast('success', state.editingId ? 'Combo saved — the engine re-hydrates instantly.' : 'Combo "' + alias + '" created — call it with model="' + alias + '".');
+          window.__railCountCache = null; // rail badges refresh
+          loadCombos();
+        } else {
+          err.textContent = (r && r.error) || 'Failed to save combo.';
+          err.hidden = false;
+        }
+      } catch (ex) {
+        err.textContent = ex.message || 'Network error';
+        err.hidden = false;
+      } finally {
+        if (submit) { submit.disabled = false; submit.textContent = state.editingId ? 'Save combo' : 'Create combo'; }
+      }
+    }
+
+    // ── test (real engine, streaming) ──
+    function openTest(alias) {
+      state.testAlias = alias;
+      $('cb-test-meta').textContent = 'POST /v1/chat/completions — model: "' + alias + '"';
+      $('cb-test-output').textContent = '';
+      $('cb-test-output').classList.remove('error');
+      $('cb-test-latency').textContent = '';
+      window.openModal && window.openModal('cb-test-modal');
+    }
+
+    async function runTest() {
+      var alias = state.testAlias;
+      if (!alias) return;
+      var out = $('cb-test-output');
+      var send = $('cb-test-send');
+      var stop = $('cb-test-stop');
+      var lat = $('cb-test-latency');
+      out.textContent = '';
+      out.classList.remove('error');
+      var prompt = String(val('cb-test-input') || '').trim() || 'Reply with exactly: COMBO-OK';
+      var apiKey = String(val('cb-test-apikey') || '').trim();
+      state.testAbort = new AbortController();
+      send.hidden = true;
+      stop.hidden = false;
+      var started = Date.now();
+      var firstChunkAt = null;
+      try {
+        var res = await window.airApi.airAiChatStream({
+          model: alias,
+          messages: [{ role: 'user', content: prompt }],
+          stream: true,
+          temperature: 0.4,
+          max_tokens: 300
+        }, apiKey, state.testAbort.signal);
+        if (!res.ok || !res.body) {
+          var j = null;
+          try { j = await res.json(); } catch (e) { /* non-json */ }
+          out.textContent = (j && (j.error && (j.error.message || JSON.stringify(j.error)))) || ('HTTP ' + res.status);
+          out.classList.add('error');
+          return;
+        }
+        var reader = res.body.getReader();
+        var dec = new TextDecoder();
+        var buf = '';
+        var full = '';
+        while (true) {
+          var chunk = await reader.read();
+          if (chunk.done) break;
+          buf += dec.decode(chunk.value, { stream: true });
+          var lines = buf.split('\n');
+          buf = lines.pop() || '';
+          for (var i = 0; i < lines.length; i++) {
+            var line = lines[i].trim();
+            if (!line || line.indexOf('data:') !== 0) continue;
+            var data = line.slice(5).trim();
+            if (data === '[DONE]') continue;
+            try {
+              var j2 = JSON.parse(data);
+              var delta = j2.choices && j2.choices[0] && j2.choices[0].delta && j2.choices[0].delta.content;
+              if (delta) {
+                if (firstChunkAt == null) { firstChunkAt = Date.now(); lat.textContent = 'first token ' + (firstChunkAt - started) + 'ms'; }
+                full += delta;
+                out.textContent = full;
+              }
+            } catch (e) { /* partial line */ }
+          }
+        }
+        if (!full) {
+          out.textContent = out.textContent || '(empty stream — check the combo legs)';
+        }
+        lat.textContent = lat.textContent || ('done in ' + (Date.now() - started) + 'ms');
+      } catch (e) {
+        if (e && e.name === 'AbortError') {
+          out.textContent = out.textContent + '\n[stopped]';
+        } else {
+          out.textContent = (e && e.message) ? e.message : 'Network error.';
+          out.classList.add('error');
+        }
+      } finally {
+        send.hidden = false;
+        stop.hidden = true;
+        state.testAbort = null;
+      }
+    }
+
+    async function loadCombos() {
+      try {
+        var r = await window.airApi.airAdmin('combos.list');
+        if (r && r.ok) {
+          var json = r.result || {};
+          state.combos = json.combos || json.items || [];
+        }
+        var pr = await window.airApi.airAdmin('providers.list');
+        if (pr && pr.ok) state.providers = ((pr.result || {}).providers || []);
+        state.comboAliases = state.combos.map(function (c) { return String(c.alias); });
+        applyFilters();
+      } catch (e) {
+        console.error(e);
+        var box = $('cb-list');
+        if (box) box.innerHTML = '<div class="empty-shell">Could not reach the fleet API. Refresh to retry.</div>';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      loadCombos();
+      $('cb-new-btn').addEventListener('click', function () { openEditor(null); });
+      $('cb-add-step').addEventListener('click', function () {
+        state.steps.push(newStep());
+        renderSteps();
+      });
+      $('cb-strategy').addEventListener('change', function () {
+        $('cb-strategy-hint').textContent = STRATEGY_HINTS[$('cb-strategy').value] || '';
+      });
+      $('cb-form').addEventListener('submit', submitForm);
+      $('cb-test-send').addEventListener('click', runTest);
+      $('cb-test-stop').addEventListener('click', function () {
+        if (state.testAbort) state.testAbort.abort();
+      });
+      $('cb-search').addEventListener('input', applyFilters);
+      $('cb-sort').addEventListener('change', applyFilters);
+      $('cb-filter').addEventListener('change', applyFilters);
+    });
+  })();
+</script>

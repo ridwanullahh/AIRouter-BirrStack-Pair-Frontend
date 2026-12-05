@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"><meta name="theme-color" content="#05B34D"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><!-- BismiLLAH (pair era): fleet API base from /app-config.js — generated at package time, editable in the CF dashboard --><script src="/app-config.js"></script><meta name="generator" content="Astro v7.4.7"><title>Sign in — AIRouter</title><meta name="description" content="AIRouter"><script>
+(function () {
+  try {
+    var stored = localStorage.getItem('airouter-theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = stored || (prefersDark ? 'dark' : 'light');
+    var root = document.documentElement;
+    root.classList.remove('light', 'dark');
+    root.classList.add(theme);
+    root.dataset.theme = theme;
+    root.style.colorScheme = theme;
+  } catch (e) {
+    document.documentElement.classList.add('light');
+  }
+})();
+</script><script>window.__AIR_RUNTIME__ = {"LB_BASE":"https://birrstack-server-fleet.onrender.com/airouter","LB_PROJECT":"airouter-beta"};</script><link rel="stylesheet" href="/_astro/Toast.n4wNSFYC.css"><style>.field[data-astro-cid-fjkzq7wa]{font-family:var(--font-sans);flex-direction:column;gap:.4rem;display:flex}.field-label[data-astro-cid-fjkzq7wa]{color:var(--text);font-size:.85rem;font-weight:600}.field-required[data-astro-cid-fjkzq7wa]{color:var(--danger);margin-left:.25rem}.field-input[data-astro-cid-fjkzq7wa]{width:100%;color:var(--text);background:var(--surface);border:1px solid var(--border);transition:border-color var(--motion-fast), box-shadow var(--motion-fast);-webkit-appearance:none;border-radius:.75rem;padding:.65rem .85rem;font-family:inherit;font-size:.95rem}.field-input[data-astro-cid-fjkzq7wa]::placeholder{color:var(--text-subtle)}.field-input[data-astro-cid-fjkzq7wa]:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft);outline:none}.field-input[data-astro-cid-fjkzq7wa]:disabled{opacity:.55;cursor:not-allowed}.field-input[data-astro-cid-fjkzq7wa].error{border-color:var(--danger)}.field-input[data-astro-cid-fjkzq7wa].error:focus{box-shadow:0 0 0 3px var(--danger-soft)}.field-desc[data-astro-cid-fjkzq7wa]{color:var(--text-muted);margin:0;font-size:.78rem}.field-desc[data-astro-cid-fjkzq7wa].error{color:var(--danger)}
+.card[data-astro-cid-mx574jlw]{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);box-shadow:var(--shadow-soft);color:var(--text);transition:border-color var(--motion-base), box-shadow var(--motion-base), transform var(--motion-fast);text-decoration:none;display:block;position:relative}.padded[data-astro-cid-mx574jlw]{padding:1.25rem}.highlight[data-astro-cid-mx574jlw]{background:linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(135deg, var(--primary), var(--accent)) border-box;border:1px solid #0000}.hoverable[data-astro-cid-mx574jlw]:hover{border-color:var(--primary);box-shadow:var(--shadow-elevated);transform:translateY(-1px)}
+.auth-wrap[data-astro-cid-bxq4xtat]{flex-direction:column;min-height:100vh;display:flex}@media (width>=1024px){.auth-wrap[data-astro-cid-bxq4xtat]{flex-direction:row}}.auth-side[data-astro-cid-bxq4xtat]{width:44%;color:var(--rail-fg);background:radial-gradient(120% 90% at 100% 0%, #f2b91c24 0%, transparent 45%), linear-gradient(160deg, var(--rail-bg) 0%, var(--rail-bg-2) 100%);box-shadow:var(--shadow-rail);flex-direction:column;justify-content:space-between;gap:2rem;padding:2.5rem 2.75rem;display:none}@media (width>=1024px){.auth-side[data-astro-cid-bxq4xtat]{display:flex}}.auth-side-brand[data-astro-cid-bxq4xtat]{align-items:center;gap:.7rem;display:inline-flex}.auth-side-name[data-astro-cid-bxq4xtat]{font-family:var(--font-display);letter-spacing:-.01em;color:#fff;font-size:1.2rem;font-weight:700}.auth-side-body[data-astro-cid-bxq4xtat]{flex-direction:column;display:flex}.auth-side-title[data-astro-cid-bxq4xtat]{font-family:var(--font-display);letter-spacing:-.02em;color:#fff;margin:.4rem 0 .8rem;font-size:2.3rem;font-weight:700;line-height:1.12}.auth-side-sub[data-astro-cid-bxq4xtat]{color:var(--rail-fg-muted);max-width:26rem;margin:0;font-size:.95rem;line-height:1.6}.auth-side-points[data-astro-cid-bxq4xtat]{color:var(--rail-fg);flex-direction:column;gap:.7rem;margin:1.6rem 0 0;padding:0;font-size:.86rem;list-style:none;display:flex}.auth-side-points[data-astro-cid-bxq4xtat] li[data-astro-cid-bxq4xtat]{align-items:center;gap:.55rem;display:flex}.auth-side-foot[data-astro-cid-bxq4xtat]{color:var(--rail-fg-muted);letter-spacing:.14em;margin:0;font-size:.66rem}.auth-main[data-astro-cid-bxq4xtat]{background:radial-gradient(900px 500px at 85% -10%, #f2b91c1a, transparent 60%), var(--bg);flex:auto;justify-content:center;align-items:center;padding:1.5rem 1rem;display:flex}.auth-card-wrap[data-astro-cid-bxq4xtat]{flex-direction:column;align-items:center;gap:1.4rem;width:100%;max-width:26rem;display:flex}.brand-link[data-astro-cid-bxq4xtat]{color:var(--text);font-weight:700;font-family:var(--font-display);align-items:center;gap:.5rem;font-size:1.15rem;text-decoration:none;display:inline-flex}.auth-card[data-astro-cid-bxq4xtat]{width:100%}.auth-title[data-astro-cid-bxq4xtat]{font-family:var(--font-display);letter-spacing:-.01em;margin:0 0 .25rem;font-size:1.5rem;font-weight:700}.auth-sub[data-astro-cid-bxq4xtat]{color:var(--text-muted);margin:0 0 1.25rem;font-size:.9rem}.auth-form[data-astro-cid-bxq4xtat]{flex-direction:column;gap:.75rem;display:flex}.auth-error[data-astro-cid-bxq4xtat]{color:var(--danger);margin:0;font-size:.85rem}.auth-foot[data-astro-cid-bxq4xtat]{color:var(--text-muted);text-align:center;margin:1.25rem 0 0;font-size:.85rem}.auth-foot[data-astro-cid-bxq4xtat] a[data-astro-cid-bxq4xtat]{color:var(--primary);font-weight:600;text-decoration:none}.auth-foot[data-astro-cid-bxq4xtat] a[data-astro-cid-bxq4xtat]:hover{text-decoration:underline}
+</style></head><body><div id="toast-root" class="toast-root" role="region" aria-live="polite" aria-label="Notifications" data-astro-cid-tqaiyvz2></div><script type="module">window.showToast=e=>{let t=document.getElementById(`toast-root`);if(!t)return;let n=document.createElement(`div`);n.className=`toast toast-${e.type??`info`}`,n.textContent=e.message,t.appendChild(n);let r=e.duration??3500;setTimeout(()=>{n.style.transition=`opacity 0.3s, transform 0.3s`,n.style.opacity=`0`,n.style.transform=`translateY(-120%)`,setTimeout(()=>n.remove(),320)},r)};</script><main><section class="auth-wrap" data-astro-cid-bxq4xtat><aside class="auth-side" data-astro-cid-bxq4xtat><div class="auth-side-brand" data-astro-cid-bxq4xtat><svg width="34" height="34" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-bxq4xtat><rect width="32" height="32" rx="9" fill="var(--color-brand-primary)" data-astro-cid-bxq4xtat></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-bxq4xtat></path><circle cx="16" cy="9" r="1.8" fill="var(--color-brand-accent)" data-astro-cid-bxq4xtat></circle></svg><span class="auth-side-name" data-astro-cid-bxq4xtat>AIRouter</span></div><div class="auth-side-body" data-astro-cid-bxq4xtat><p class="kicker" data-astro-cid-bxq4xtat>Routing Console</p><h2 class="auth-side-title" data-astro-cid-bxq4xtat>One mesh.<br data-astro-cid-bxq4xtat>Every provider.<br data-astro-cid-bxq4xtat>Real failover.</h2><p class="auth-side-sub" data-astro-cid-bxq4xtat>Combos, keys, and usage under one roof — the enterprise AI routing plane for the BirrStack fleet.</p><ul class="auth-side-points" data-astro-cid-bxq4xtat><li data-astro-cid-bxq4xtat><span class="led led-live" data-astro-cid-bxq4xtat></span>Realtime engine — no baking, no snapshots</li><li data-astro-cid-bxq4xtat><span class="led led-gold" data-astro-cid-bxq4xtat></span>Codebase built-in provider catalog</li><li data-astro-cid-bxq4xtat><span class="led led-live" data-astro-cid-bxq4xtat></span>air_sk_ keys with scopes and rate limits</li></ul></div><p class="auth-side-foot mono" data-astro-cid-bxq4xtat>BETALIGHT FLEET · 1448 AH</p></aside><div class="auth-main" data-astro-cid-bxq4xtat><div class="auth-card-wrap" data-astro-cid-bxq4xtat><a href="/" class="brand-link" aria-label="AIRouter home" data-astro-cid-bxq4xtat><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true" data-astro-cid-bxq4xtat><rect width="32" height="32" rx="9" fill="var(--primary)" data-astro-cid-bxq4xtat></rect><path d="M9 21V11L16 16L23 11V21" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-bxq4xtat></path><circle cx="16" cy="9" r="1.8" fill="var(--accent)" data-astro-cid-bxq4xtat></circle></svg><span data-astro-cid-bxq4xtat>AIRouter</span></a><div data-astro-cid-mx574jlw="true" class="card highlight padded auth-card"><h1 class="auth-title" data-astro-cid-bxq4xtat>Welcome back</h1><p class="auth-sub" data-astro-cid-bxq4xtat>Sign in to your routing console.</p><form id="login-form" class="auth-form" autocomplete="on" data-astro-cid-bxq4xtat><input type="hidden" name="redirect" value="/app/dashboard" data-astro-cid-bxq4xtat><div class="field" data-astro-cid-fjkzq7wa><label for="email" class="field-label" data-astro-cid-fjkzq7wa>Email<span class="field-required" aria-hidden="true" data-astro-cid-fjkzq7wa>*</span></label><input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" class="field-input" data-astro-cid-fjkzq7wa></div><div class="field" data-astro-cid-fjkzq7wa><label for="password" class="field-label" data-astro-cid-fjkzq7wa>Password<span class="field-required" aria-hidden="true" data-astro-cid-fjkzq7wa>*</span></label><input id="password" name="password" type="password" placeholder="Your password" required autocomplete="current-password" class="field-input" data-astro-cid-fjkzq7wa></div><div class="field" data-astro-cid-fjkzq7wa><label for="mfaCode" class="field-label" data-astro-cid-fjkzq7wa>MFA code (if enabled)</label><input id="mfaCode" name="mfaCode" type="text" placeholder="6-digit code" autocomplete="one-time-code" class="field-input" data-astro-cid-fjkzq7wa></div><button id="login-submit" type="submit" class="btn btn-primary btn-md block"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class aria-hidden="true"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+              Sign in
+            </button><!-- .btn styles moved to global.css for unscoped use across all pages --><p id="login-error" class="auth-error" hidden data-astro-cid-bxq4xtat></p></form><p class="auth-foot" data-astro-cid-bxq4xtat>Don't have an account? <a href="/auth/signup" data-astro-cid-bxq4xtat>Sign up</a></p></div></div></div></section></main></body></html><script type="module" src="/_astro/login.astro_astro_type_script_index_0_lang.pH-M2NJK.js"></script><script>
+  // 2FA ACCESS GATE (BismiLLAH): /auth/login is a gated route on the static
+  // tier. Verify the signed gate token before showing the form; invalid or
+  // missing tokens are redirected to /auth/access-key with a correct
+  // redirect target (never loops — the gate page is exempt).
+  (function accessGate() {
+    // The ES-module bridge is DEFERRED — inline scripts run first. Poll for
+    // the bridge (max ~6s) before enforcing the gate.
+    var tries = 0;
+    (function waitBridge() {
+      if (!window.airApi || !window.airApi.enforceAccessGate) {
+        if (++tries > 120) return; // bridge never loaded — fail safe (page renders)
+        return setTimeout(waitBridge, 50);
+      }
+      window.airApi.enforceAccessGate().then(function (gated) {
+        if (gated) document.documentElement.setAttribute('data-gate-ok', '1');
+      }).catch(function () { /* network failure — leave the page as-is */ });
+    })();
+  })();
+  (function () {
+    var form = document.getElementById('login-form');
+    var errEl = document.getElementById('login-error');
+    var submitBtn = document.getElementById('login-submit');
+    if (!form || !errEl || !submitBtn) return;
+
+    function setLoading(loading) {
+      if (loading) {
+        submitBtn.setAttribute('data-loading', 'true');
+        submitBtn.classList.add('loading');
+        submitBtn.disabled = true;
+      } else {
+        submitBtn.removeAttribute('data-loading');
+        submitBtn.classList.remove('loading');
+        submitBtn.disabled = false;
+      }
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errEl.hidden = true;
+      errEl.textContent = '';
+      var fd = new FormData(form);
+      var body = {
+        email: fd.get('email'),
+        password: fd.get('password'),
+      };
+      var mfa = fd.get('mfaCode');
+      if (mfa) body.mfaCode = mfa;
+      var _qs = new URLSearchParams(location.search); var redirect = (_qs.get('redirect') || fd.get('redirect') || '/app/dashboard'); if (!(redirect.startsWith('/') && !redirect.startsWith('//'))) redirect = '/app/dashboard';
+      setLoading(true);
+      try {
+        // BismiLLAH (2026-09-13): SSR-TIER FIRST. On the Node/AppSail
+        // deployment the same-origin /api/auth/login route sets the HttpOnly
+        // air_session/air_access/air_refresh cookies AND returns the session
+        // token for the localStorage mirror. Going through the lightbase
+        // invoke here (static-tier contract) can NEVER set those HttpOnly
+        // cookies on this origin, so the server middleware bounced freshly
+        // logged-in users straight back to /auth/login — the reported
+        // "redirects to login after successful login" loop. Same-origin
+        // first, lightbase invoke only as the static-tier fallback.
+        var r;
+        try {
+          var sres = await fetch('/api/auth/login', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body),
+          });
+          if (!sres.ok) { // PAIR-TIER: static host answers 404/405 for POST /api/* — invoke fallback (fleet strict-JSON)
+            // Static tier: no SSR auth route — use the invoke path.
+            // Static tier: no SSR auth route — use the invoke path.
+            r = await window.airApi.airAdmin('auth.login', body);
+          } else if (sres.ok) {
+            var sj = await sres.json().catch(function () { return null; });
+            if (sj && sj.mfaRequired) {
+              errEl.textContent = 'MFA code required. Enter the 6-digit code from your authenticator app.';
+              errEl.hidden = false;
+              return;
+            }
+            r = { ok: true, status: sres.status, result: sj };
+          } else {
+            var ej = await sres.json().catch(function () { return null; });
+            var emsg = (ej && ej.error && (ej.error.message || ej.error.code)) || 'Login failed.';
+            r = { ok: false, status: sres.status, error: emsg };
+          }
+        } catch (eNet) {
+          // Network failure on the same-origin attempt → static-tier fallback.
+          r = await window.airApi.airAdmin('auth.login', body);
+        }
+        if (!r.ok) {
+          errEl.textContent = r.error || 'Login failed.';
+          errEl.hidden = false;
+          return;
+        }
+        var json = r.result || {};
+        if (json && json.mfaRequired) {
+          errEl.textContent = 'MFA code required. Enter the 6-digit code from your authenticator app.';
+          errEl.hidden = false;
+          return;
+        }
+        // Keep the localStorage mirror in sync on BOTH tiers (the HttpOnly
+        // cookie is set server-side on the SSR tier).
+        if (json && json.sessionToken) {
+          window.airApi.setSessionToken(json.sessionToken);
+        } else if (json && json.accessToken) {
+          // SSR tier w/o session token (no airouser yet): mirror the access
+          // token as the session so client-side lightbase invokes keep
+          // working until the next full login.
+          try { localStorage.setItem('air.access', json.accessToken); } catch (e) {}
+        }
+        if (json && json.csrf) {
+          document.cookie = 'air_csrf=' + json.csrf + '; path=/; SameSite=Lax';
+          try { localStorage.setItem('air_csrf', json.csrf); } catch (e) {}
+        }
+        window.showToast?.({ type: 'success', message: 'Signed in. Redirecting...' });
+        setTimeout(function () { location.href = redirect; }, 300);
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.hidden = false;
+      } finally {
+        setLoading(false);
+      }
+    });
+  })();
+</script>
