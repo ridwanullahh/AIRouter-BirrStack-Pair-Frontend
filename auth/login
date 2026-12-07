@@ -43,6 +43,32 @@
     var submitBtn = document.getElementById('login-submit');
     if (!form || !errEl || !submitBtn) return;
 
+    // BismiLLAH: robust auth error unwrapping. The tiers return many error
+    // shapes ({error:{code,message}}, {error:'[CODE] msg'}, {message},
+    // {detail}, Error objects, strings). Pick the first usable human message
+    // so auth failures never render "[object Object]" or "undefined".
+    function authErrorText(err, fallback) {
+      function pick(v, depth) {
+        if (typeof v === 'string') {
+          var s = v.trim();
+          if (s && s !== '[object Object]' && s.toLowerCase().indexOf('object object') === -1) {
+            var m = s.match(/^\[(.+?)\]\s*(.*)$/);
+            return m && m[2] ? m[2] : s;
+          }
+          return '';
+        }
+        if (!v || typeof v !== 'object' || depth > 5) return '';
+        var keys = ['message', 'error', 'detail', 'msg', 'title', 'statusText', 'code'];
+        for (var i = 0; i < keys.length; i++) {
+          if (v[keys[i]] == null) continue;
+          var got = pick(v[keys[i]], depth + 1);
+          if (got) return got;
+        }
+        return '';
+      }
+      return pick(err, 0) || (fallback || 'Request failed. Please try again.');
+    }
+
     function setLoading(loading) {
       if (loading) {
         submitBtn.setAttribute('data-loading', 'true');
@@ -100,7 +126,8 @@
             r = { ok: true, status: sres.status, result: sj };
           } else {
             var ej = await sres.json().catch(function () { return null; });
-            var emsg = (ej && ej.error && (ej.error.message || ej.error.code)) || 'Login failed.';
+            // BismiLLAH: unwrap {error:{code,message}} / {error:'...'} / {message} safely.
+            var emsg = authErrorText(ej, 'Login failed.');
             r = { ok: false, status: sres.status, error: emsg };
           }
         } catch (eNet) {
@@ -108,7 +135,10 @@
           r = await window.airApi.airAdmin('auth.login', body);
         }
         if (!r.ok) {
-          errEl.textContent = r.error || 'Login failed.';
+          // BismiLLAH: render a clean human message — never "[object Object]".
+          // 401 with no usable API message maps to the standard credentials hint.
+          var loginFb = r.status === 401 ? 'Invalid email or password.' : 'Login failed.';
+          errEl.textContent = authErrorText(r.error, loginFb);
           errEl.hidden = false;
           return;
         }
@@ -135,7 +165,8 @@
         window.showToast?.({ type: 'success', message: 'Signed in. Redirecting...' });
         setTimeout(function () { location.href = redirect; }, 300);
       } catch (err) {
-        errEl.textContent = err.message;
+        // BismiLLAH: unwrapped render — never "[object Object]" or "undefined".
+        errEl.textContent = authErrorText(err, 'Login failed.');
         errEl.hidden = false;
       } finally {
         setLoading(false);
